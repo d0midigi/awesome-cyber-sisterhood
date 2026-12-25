@@ -1,6 +1,26 @@
 # · Awesome Cybersecurity Sisterhood (ACS) · 
 <p><a href="https://github.com/sindresorhus/awesome" target="_blank" rel="noopener noreferrer"> <img src="https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg" alt="Awesome" /> </a></p>
 
+
+<div style="display: flex; flex-wrap: wrap; gap: 16px; margin: 16px 0;">
+
+  <div style="flex: 1 1 250px; border: 1px solid #e1e4e8; border-radius: 12px; padding: 20px; box-shadow: 0 4px 12px rgba(0,0,0,0.08); background-color: #ffffff; color: #24292e;">
+    <h3 style="margin: 0 0 8px 0; font-size: 1.15rem;">Card One</h3>
+    <p style="margin: 0; font-size: 0.9rem; line-height: 1.5; color: #586069;">
+      Description text for the first card goes here.
+    </p>
+  </div>
+
+  <div style="flex: 1 1 250px; border: 1px solid #e1e4e8; border-radius: 12px; padding: 20px; box-shadow: 0 4px 12px rgba(0,0,0,0.08); background-color: #ffffff; color: #24292e;">
+    <h3 style="margin: 0 0 8px 0; font-size: 1.15rem;">Card Two</h3>
+    <p style="margin: 0; font-size: 0.9rem; line-height: 1.5; color: #586069;">
+      Description text for the second card goes here.
+    </p>
+  </div>
+
+</div>
+
+
 An awesome curated directory of global associations, regional communities, U.S. state chapters, university clubs, K–12 STEM programs, training accelerators, conferences, and media for and empowering women and girls in cybersecurity.
 ### · Purpose of Awesome Cyber Sisterhood (ACS) ·
 The global movement of women in tech is rapidly transforming the modern technology industry. Women and girls are making their mark across every corner of tech and STEM - from writing code and running network cables to triaging cyber incidents and leading IT operations. Cultural shifts, broader education access, and rising industry demand are driving **women into high-impact technical roles across the entire cybersecurity and tech sector**.
