@@ -3,6 +3,188 @@
 
 ![d0midigi's GitHub Banner](https://raw.githubusercontent.com/GeneralKaos666/GeneralKaos666/HEAD/GeneralKaos666-readme-banner.png)
 
+# Financial Performance Report
+
+<div class="financial-report-wrapper">
+  <table class="markdown-table financial-report">
+    <thead>
+      <tr>
+        <th class="account-header">Account</th>
+        <th class="amount-header">Q1 2025</th>
+        <th class="amount-header">Q2 2025</th>
+        <th class="amount-header">Q3 2025</th>
+        <th class="amount-header">Q4 2025</th>
+        <th class="total-header">Annual Total</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr class="revenue-section">
+        <td class="account-name primary-account">Total Revenue</td>
+        <td class="currency-cell positive">$247,500</td>
+        <td class="currency-cell positive">$289,750</td>
+        <td class="currency-cell positive">$312,400</td>
+        <td class="currency-cell positive">$356,800</td>
+        <td class="currency-cell total positive">$1,206,450</td>
+      </tr>
+      <tr class="expense-section">
+        <td class="account-name primary-account">Operating Expenses</td>
+        <td class="currency-cell negative">($142,300)</td>
+        <td class="currency-cell negative">($158,900)</td>
+        <td class="currency-cell negative">($167,200)</td>
+        <td class="currency-cell negative">($189,500)</td>
+        <td class="currency-cell total negative">($657,900)</td>
+      </tr>
+      <tr class="sub-account">
+        <td class="account-name sub-account-name">├─ Personnel</td>
+        <td class="currency-cell">$85,000</td>
+        <td class="currency-cell">$88,000</td>
+        <td class="currency-cell">$92,000</td>
+        <td class="currency-cell">$95,000</td>
+        <td class="currency-cell">$360,000</td>
+      </tr>
+      <tr class="sub-account">
+        <td class="account-name sub-account-name">├─ Marketing</td>
+        <td class="currency-cell">$32,500</td>
+        <td class="currency-cell">$38,200</td>
+        <td class="currency-cell">$41,800</td>
+        <td class="currency-cell">$48,600</td>
+        <td class="currency-cell">$161,100</td>
+      </tr>
+      <tr class="profit-section">
+        <td class="account-name primary-account">Net Income</td>
+        <td class="currency-cell profit">$105,200</td>
+        <td class="currency-cell profit">$130,850</td>
+        <td class="currency-cell profit">$145,200</td>
+        <td class="currency-cell profit">$167,300</td>
+        <td class="currency-cell total profit">$548,550</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<style>
+.financial-report-wrapper {
+  margin: 2rem 0;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.financial-report {
+  margin: 0;
+  font-variant-numeric: tabular-nums;
+}
+
+.financial-report th {
+  padding: 18px 24px;
+  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+  border-bottom: 2px solid #dee2e6;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-size: 0.9em;
+}
+
+.financial-report td {
+  padding: 16px 24px;
+  border-bottom: 1px solid #f1f3f4;
+  vertical-align: middle;
+}
+
+.financial-report .account-header {
+  text-align: left;
+  padding-left: 32px;
+}
+
+.financial-report .amount-header,
+.financial-report .total-header {
+  text-align: right;
+  padding-right: 32px;
+}
+
+.financial-report .account-name {
+  font-weight: 500;
+  padding-left: 32px;
+}
+
+.financial-report .sub-account-name {
+  font-weight: 400;
+  color: #6c757d;
+  padding-left: 48px;
+}
+
+.financial-report .primary-account {
+  font-weight: 600;
+  font-size: 1.05em;
+}
+
+.financial-report .currency-cell {
+  text-align: right;
+  padding-right: 32px;
+  font-family: 'SF Mono', Monaco, 'Cascadia Code', monospace;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.financial-report .positive {
+  color: #28a745;
+}
+
+.financial-report .negative {
+  color: #dc3545;
+}
+
+.financial-report .profit {
+  color: #007bff;
+  font-weight: 600;
+}
+
+.financial-report .total {
+  font-weight: 700;
+  border-top: 2px solid #dee2e6;
+  background-color: rgba(248, 249, 250, 0.8);
+  font-size: 1.05em;
+}
+
+.financial-report .revenue-section {
+  background-color: rgba(212, 237, 218, 0.3);
+}
+
+.financial-report .expense-section {
+  background-color: rgba(248, 215, 218, 0.3);
+}
+
+.financial-report .profit-section {
+  background-color: rgba(204, 229, 255, 0.3);
+  border-top: 3px solid #007bff;
+}
+
+.financial-report .sub-account {
+  background-color: rgba(248, 249, 250, 0.5);
+}
+
+/* Responsive adjustments */
+@media screen and (max-width: 768px) {
+  .financial-report th,
+  .financial-report td {
+    padding: 12px 16px;
+    font-size: 0.9em;
+  }
+  
+  .financial-report .account-name {
+    padding-left: 20px;
+  }
+  
+  .financial-report .sub-account-name {
+    padding-left: 32px;
+  }
+  
+  .financial-report .currency-cell {
+    padding-right: 20px;
+  }
+}
+</style>
+
 
 *An awesome curated directory of global associations, regional communities, U.S. state chapters, university clubs, K–12 STEM programs, training accelerators, conferences, and media for and empowering women and girls in cybersecurity.*
 
