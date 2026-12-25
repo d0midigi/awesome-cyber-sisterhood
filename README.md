@@ -4,6 +4,14 @@
 *An awesome curated directory of global associations, regional communities, U.S. state chapters, university clubs, K–12 STEM programs, training accelerators, conferences, and media for and empowering women and girls in cybersecurity.*
 
 
+<fieldset>
+  <legend><b>Card Title</b></legend>
+  <p>Your browser draws a clean border around this block automatically, even if CSS styles are restricted.</p>
+  <a href="https://example.com">Open Link</a>
+</fieldset>
+
+
+
 <table>
   <tr>
     <td width="350" valign="top">
