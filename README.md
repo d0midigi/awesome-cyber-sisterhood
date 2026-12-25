@@ -1,14 +1,22 @@
 # · Awesome Cybersecurity Sisterhood (ACS) · 
 <p><a href="https://github.com/sindresorhus/awesome" target="_blank" rel="noopener noreferrer"> <img src="https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg" alt="Awesome" /> </a></p>
-This word is <strong>bold via HTML</strong> in the middle of a sentence.
 
-<div class="note">
-  A block-level HTML element on its own lines.
-</div>
-<p>Press <kbd>Ctrl</kbd> + <kbd>C</kbd> to copy. Water is H<sub>2</sub>O.</p>
+*An awesome curated directory of global associations, regional communities, U.S. state chapters, university clubs, K–12 STEM programs, training accelerators, conferences, and media for and empowering women and girls in cybersecurity.*
 
-An awesome curated directory of global associations, regional communities, U.S. state chapters, university clubs, K–12 STEM programs, training accelerators, conferences, and media for and empowering women and girls in cybersecurity.
-### · Purpose of Awesome Cyber Sisterhood (ACS) ·
+
+<table>
+  <tr>
+    <td width="350" valign="top">
+      <h3>Card Title</h3>
+      <p>GitHub automatically renders a subtle border and padding around table cells, giving you a reliable card layout without inline CSS.</p>
+      <a href="https://example.com"><b>Learn More →</b></a>
+    </td>
+  </tr>
+</table>
+
+
+
+## · Purpose of Awesome Cyber Sisterhood (ACS) ·
 The global movement of women in tech is rapidly transforming the modern technology industry. Women and girls are making their mark across every corner of tech and STEM - from writing code and running network cables to triaging cyber incidents and leading IT operations. Cultural shifts, broader education access, and rising industry demand are driving **women into high-impact technical roles across the entire cybersecurity and tech sector**.
 
 In an industry where men are still the majority, **Awesome Cyber Sisterhood (ACS)** was built as a practical, community-driven directory designed to connect women and girls with the right people, training, communities, and spaces that accelerate technical careers.
