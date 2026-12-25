@@ -1,10 +1,9 @@
-# awesome-cyber-sisterhood
-An awesome curated directory of global associations, U.S. state chapters, university clubs, K–12 STEM programs, conferences, and media for women and girls in cybersecurity.
+# Awesome Cybersecurity Sisterhood [![Awesome](https://awesome.re)](https://awesome.re)
+An awesome curated directory of global associations, regional communities, U.S. state chapters, university clubs, K–12 STEM programs, training accelerators, conferences, and media for and empowering women and girls in cybersecurity.
 
-# Awesome Cybersecurity for Females [![Awesome](https://awesome.re)](https://awesome.re)
+> A curated directory of global associations,  K–12 STEM programs, , state chapters, conferences, and media empowering women and girls in cybersecurity.
 
-> A curated directory of global associations, regional communities, K–12 STEM programs, training accelerators, state chapters, conferences, and media empowering women and girls in cybersecurity.
-
+---
 ## Contents
 
 - [Global & International Associations](#global--international-associations)
