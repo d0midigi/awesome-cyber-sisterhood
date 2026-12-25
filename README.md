@@ -35,7 +35,7 @@ A quick rundown to guide you.
 
 ---
 
-## · ACS Resources ·
+## · ACS General Resources ·
 Quick tidbits of useful information.
 - • **Women in Tech:** [Statistics](https://www.womentech.net/women-technology-statistics)
 - • **Women in Tech:** [Mentoring Guide](https://www.womentech.net/blog/women-in-tech-mentoring-program-guide-womentech-network)
@@ -63,11 +63,11 @@ Attending a women in tech event connects you with peers who are focused on learn
 
 To make the most out of your first time attending, there are a few things to keep in mind that will help you get the most out of the experience:
 
-• **First: Prepare in advance:** In male-dominated tech and security spaces, women frequently deal with gatekeeping, imposter syndrome, or being overlooked in crowded rooms. Reaching out early neutralizes those hurdles: Research the speaker lineup and reach out to fellow attendees online before the event begins. Preparing in advance gives you an immediate competitive edge by transforming cold introductions into warm conversations, and because most attendees show up cold and simply react to the schedule, doing your homework puts you in the top tier of visible, memorable participants before you even walk through the front door. When you attend one of the women in tech events, you can expect to meet other like-minded individuals who are looking to learn and grow in their careers just as you are.
+**First: Prepare in advance:** In male-dominated tech and security spaces, women frequently deal with gatekeeping, imposter syndrome, or being overlooked in crowded rooms. Reaching out early neutralizes those hurdles: Research the speaker lineup and reach out to fellow attendees online before the event begins. Preparing in advance gives you an immediate competitive edge by transforming cold introductions into warm conversations, and because most attendees show up cold and simply react to the schedule, doing your homework puts you in the top tier of visible, memorable participants before you even walk through the front door. When you attend one of the women in tech events, you can expect to meet other like-minded individuals who are looking to learn and grow in their careers just as you are.
 
-• **Second: Network actively:** Take some time to introduce yourself to as many people as you can during sessions and breaks. These events are a great opportunity to expand your professional network and make life-long connections by building relationships that can lead to long-term professional support and unexpected career opportunities.
+**Second: Network actively:** Take some time to introduce yourself to as many people as you can during sessions and breaks. These events are a great opportunity to expand your professional network and make life-long connections by building relationships that can lead to long-term professional support and unexpected career opportunities.
 
-• **Third: Follow up:** Be sure to follow up with the people you meet after the event by sending a quick message to your new connection to keep the momentum going. Finally, Women in tech events are an awesome way to get involved in the tech community, learn new things, and meet amazing people. By putting yourself 'out there,'and stepping outside of your comfort zone, engaging with the tech community can open doors you did not even know existed!
+**Third: Follow up:** Be sure to follow up with the people you meet after the event by sending a quick message to your new connection to keep the momentum going. Finally, Women in tech events are an awesome way to get involved in the tech community, learn new things, and meet amazing people. By putting yourself 'out there,'and stepping outside of your comfort zone, engaging with the tech community can open doors you did not even know existed!
 
 I hope that these tips will help you to make the most out of your experience!
 
