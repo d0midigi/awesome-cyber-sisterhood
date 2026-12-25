@@ -1,35 +1,10 @@
 # · Awesome Cybersecurity Sisterhood (ACS) · 
 <p><a href="https://github.com/sindresorhus/awesome" target="_blank" rel="noopener noreferrer"> <img src="https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg" alt="Awesome" /> </a></p>
+This word is <strong>bold via HTML</strong> in the middle of a sentence.
 
-<div style="max-width: 350px; border: 1px solid #e1e4e8; border-radius: 12px; padding: 20px; box-shadow: 0 4px 12px rgba(0,0,0,0.08); font-family: sans-serif; background-color: #ffffff; color: #24292e; margin: 16px 0;">
-  <h3 style="margin: 0 0 8px 0; font-size: 1.25rem;">Card Title</h3>
-  <p style="margin: 0 0 16px 0; font-size: 0.95rem; line-height: 1.5; color: #586069;">
-    This is a self-contained card built with vanilla inline HTML and CSS inside a Markdown document.
-  </p>
-  <a href="https://example.com" style="display: inline-block; padding: 8px 16px; background-color: #0366d6; color: #ffffff; text-decoration: none; border-radius: 6px; font-weight: 600; font-size: 0.9rem;">
-    Learn More
-  </a>
+<div class="note">
+  A block-level HTML element on its own lines.
 </div>
-
-
-<div style="display: flex; flex-wrap: wrap; gap: 16px; margin: 16px 0;">
-
-  <div style="flex: 1 1 250px; border: 1px solid #e1e4e8; border-radius: 12px; padding: 20px; box-shadow: 0 4px 12px rgba(0,0,0,0.08); background-color: #ffffff; color: #24292e;">
-    <h3 style="margin: 0 0 8px 0; font-size: 1.15rem;">Card One</h3>
-    <p style="margin: 0; font-size: 0.9rem; line-height: 1.5; color: #586069;">
-      Description text for the first card goes here.
-    </p>
-  </div>
-
-  <div style="flex: 1 1 250px; border: 1px solid #e1e4e8; border-radius: 12px; padding: 20px; box-shadow: 0 4px 12px rgba(0,0,0,0.08); background-color: #ffffff; color: #24292e;">
-    <h3 style="margin: 0 0 8px 0; font-size: 1.15rem;">Card Two</h3>
-    <p style="margin: 0; font-size: 0.9rem; line-height: 1.5; color: #586069;">
-      Description text for the second card goes here.
-    </p>
-  </div>
-
-</div>
-
 
 An awesome curated directory of global associations, regional communities, U.S. state chapters, university clubs, K–12 STEM programs, training accelerators, conferences, and media for and empowering women and girls in cybersecurity.
 ### · Purpose of Awesome Cyber Sisterhood (ACS) ·
