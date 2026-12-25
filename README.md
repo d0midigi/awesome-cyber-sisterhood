@@ -13,9 +13,9 @@ This isn't about gatekeeping or special treatment - it's about **access**. Backe
 
 *A curated directory of global associations, K-12 STEM programs, state chapters, conferences, and media empowering women and girls in cybersecurity and tech.*
 
-## · ACS Contents· 
+# · ACS Contents· 
 A quick rundown to guide you.
-- [• ACS General Resources](#acs-resources)
+- • [ACS General Resources](#acs-resources)
 - [• Upcoming Virtual Tech Events](#upcoming-virtual-tech-events)
 - [• Women in Tech Events: What to Expect & How to Prepare](#women-in-tech-events:-what-to-expect-&-how-to-prepare)
 - [• Quick Links to Locate Women in Tech in a City Near You!](#quick-links-to-locate-women-in-tech-in-a-city-near-you)
