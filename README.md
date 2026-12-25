@@ -2,7 +2,7 @@
 <p><a href="https://github.com/sindresorhus/awesome" target="_blank" rel="noopener noreferrer"> <img src="https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg" alt="Awesome" /> </a></p>
 
 An awesome curated directory of global associations, regional communities, U.S. state chapters, university clubs, K–12 STEM programs, training accelerators, conferences, and media for and empowering women and girls in cybersecurity.
-# · Purpose of Awesome Cyber Sisterhood (ACS) ·
+## · Purpose of Awesome Cyber Sisterhood (ACS) ·
 The global movement of women in tech is rapidly transforming the modern technology industry. Women and girls are making their mark across every corner of tech and STEM - from writing code and running network cables to triaging cyber incidents and leading IT operations. Cultural shifts, broader education access, and rising industry demand are driving **women into high-impact technical roles across the entire cybersecurity and tech sector**.
 
 In an industry where men are still the majority, **Awesome Cyber Sisterhood (ACS)** was built as a practical, community-driven directory designed to connect women and girls with the right people, training, communities, and spaces that accelerate technical careers.
