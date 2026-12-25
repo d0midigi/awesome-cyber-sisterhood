@@ -5,6 +5,7 @@ This word is <strong>bold via HTML</strong> in the middle of a sentence.
 <div class="note">
   A block-level HTML element on its own lines.
 </div>
+<p>Press <kbd>Ctrl</kbd> + <kbd>C</kbd> to copy. Water is H<sub>2</sub>O.</p>
 
 An awesome curated directory of global associations, regional communities, U.S. state chapters, university clubs, K–12 STEM programs, training accelerators, conferences, and media for and empowering women and girls in cybersecurity.
 ### · Purpose of Awesome Cyber Sisterhood (ACS) ·
