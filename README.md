@@ -143,7 +143,17 @@ Women in tech events are a great way to get involved in the tech community and m
 | **Jan 28 2027** | [· Navigating the Path to Leadership](https://www.womentech.net/events/navigating-path-leadership) |
 | **Feb 04 2027** | [· How to Move Into AI Product Leadership: The Skills and Decisions Behind Real AI Products](https://www.womentech.net/events/how-move-ai-product-leadership-skills-and-decisions-behind-real-ai-products) |
 | **May 18 2027** | [· Women in Tech Global Conference 2027](https://www.womentech.net/women-tech-conference) |
+|<table>
+  <tr>
+    <td width="350" valign="top">
+      <h3>Card Title</h3>
+      <p>GitHub automatically renders a subtle border and padding around table cells, giving you a reliable card layout without inline CSS.</p>
+      <a href="https://example.com"><b>Learn More →</b></a>
+    </td>
+  </tr>
+</table>
 
+|
 ### · Women in Tech Events: What to Expect & How to Prepare ·
 Attending a women in tech event connects you with peers who are focused on learning and advancing their careers. Most events feature sessions on career growth, networking, and emerging technology trends, alongside opportunities to speak directly with recruiters about open roles. Many also host casual social gatherings - like happy hours or lunch-and-learns - that make it easy to build relationships in a relaxed environment.
 
