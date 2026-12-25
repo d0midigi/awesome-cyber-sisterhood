@@ -239,6 +239,20 @@ Quickly discover Women in Tech locations and functions near you.
 ## · U.S. State-by-State Chapters & Student Clubs ·
 
 ***Note:** Most national organizations (WiCyS, WSC, WISP, ISSA WIS, BlackGirlsHack, CyberPatriot, and Girl Scouts) maintain distributed chapters across all 50 states. Below are major regional hubs and active university student chapters.*
+
+
+<table>
+  <tr>
+    <td width="350" valign="top">
+      <h3>Alabama</h3>
+      <ul><li><a href="wicys.io"></a>wicys</li></ul>
+      <p>GitHub automatically renders a subtle border and padding around table cells, giving you a reliable card layout without inline CSS.</p>
+      <a href="https://example.com"><b>Learn More →</b></a>
+    </td>
+  </tr>
+</table>
+
+
 - **Alabama** - [WiCyS Central Alabama](https://www.wicys.org/wicys-central-alabama-affiliate/), [WiCyS Northern Alabama (Huntsville)](https://www.wicys.org/wicys-northern-alabama-affiliate/), [University of Alabama in Huntsville (UAH) WiCyS](https://www.wicys.org/project/the-university-of-alabama-in-huntsville/).
 - **Arizona** - [WiCyS Phoenix](https://www.wicys.org/wicys-phoenix-az/), [Cybersecurity Council of Arizona](https://www.linkedin.com/company/ccofaz), [University of Arizona WiCyS](https://wicysuarizona.com/), [Arizona State University (ASU) WiCyS](https://infosci.arizona.edu/wicys).
 - **California** - [WiCyS Los Angeles](https://www.wicys.org/wicys-los-angeles/), [WiCyS Silicon Valley](https://www.wicys.org/wicys-silicon-valley/), [WiCyS San Diego](https://wicyssandiego.org/), WSC SoCal, WSC Bay Area, [WISP Bay Area & LA](https://www.instagram.com/wispsfbayarea/), [CSUSB WiCyS](https://www.csusb.edu/cybersecurity/student-resources/student-clubs/women-cybersecurity-wicys), [UC Irvine WiCyS](https://sites.uci.edu/wicys/), [UC Berkeley Women in Tech/Security](https://www.ischool.berkeley.edu/events/2025/women-tech-panel), [Cal Poly Pomona SWIFT](https://www.calpolyswift.org/).
