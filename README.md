@@ -1,8 +1,7 @@
 # · Awesome Cybersecurity Sisterhood (ACS) · 
 <p><a href="https://github.com/sindresorhus/awesome" target="_blank" rel="noopener noreferrer"> <img src="https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg" alt="Awesome" /> </a></p>
-
 <p><img src="https://github.com/d0midigi/awesome-cyber-sisterhood
-     /blob/main/reddit-glitch.png?raw=true" alt="Awesome Cybersecurity Reddit Communities" width="745" height="550" /></p><br />
+     /blob/master/img/women-in-cybersecurity4.jpg?raw=true" alt="Awesome Cybersecurity Reddit Communities" width="745" height="550" /></p><br />
 
 
 
