@@ -1,21 +1,13 @@
 # · Awesome Cybersecurity Sisterhood (ACS) · 
 <p><a href="https://github.com/sindresorhus/awesome" target="_blank" rel="noopener noreferrer"> <img src="https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg" alt="Awesome" /> </a></p>
 <p>
-  <img src="img/women-in-cybersecurity4.jpg" alt="Awesome Cybersecurity Reddit Communities" width="745" height="550" />
+  <img src="images/women-in-cybersecurity4.jpg" alt="Awesome Cybersecurity Reddit Communities" width="745" height="550" />
 </p><br />
 
-
-
-![d0midigi's GitHub Banner](https://raw.githubusercontent.com/GeneralKaos666/GeneralKaos666/HEAD/GeneralKaos666-readme-banner.png)
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=900&color=B026FF&center=true&vcenter=true&width=600&lines=Android+%26+Mobile+App+Developer;KDE+Plasma+Desktop+Themer;Terminal+%26+Shell+Enthusiast;Git+%26+Open+Source+Builder" alt="Android & Mobile App Developer, KDE Plasma Desktop Themer, Terminal & Shell Enthusiast, Git & Open Source Builder" />
 </p>
-
-
-
-![d0midigi's GitHub Banner](https://raw.githubusercontent.com/GeneralKaos666/GeneralKaos666/HEAD/GeneralKaos666-readme-banner.png)
-
 
 *An awesome curated directory of global associations, regional communities, U.S. state chapters, university clubs, K–12 STEM programs, training accelerators, conferences, and media for and empowering women and girls in cybersecurity.*
 
