@@ -6,10 +6,10 @@
 
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=900&color=B026FF&center=true&vcenter=true&width=600&lines=Android+%26+Mobile+App+Developer;KDE+Plasma+Desktop+Themer;Terminal+%26+Shell+Enthusiast;Git+%26+Open+Source+Builder" alt="Android & Mobile App Developer, KDE Plasma Desktop Themer, Terminal & Shell Enthusiast, Git & Open Source Builder" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=900&color=B026FF&center=true&vcenter=true&width=1000&lines=Representing+Women+and+Girls+in+Cybersecurity+and+STEM;Building+Communities+Without+Gatekeeping;From+Packet+Capture+to+Incident+Response+and+Ethical+Hacking;Connecting+Security+Practitioners+Worldwide;Creating+Cyber+Sisterhood+Bonds+and+Lifelong+Relationships;CTFs,+Workshops,+and+Study+Groups;Training,+Conferences,+and+Mentorship;K-12+STEM+and+University+Club+Inclusion;Scholarships,+Networking,+and+Career+Pipelines;Shifting+to+Close+the+Gender+Diversity+Gap;Commitment,+Leadership,+Dedication" alt="Representing Women and Girls in Cybersecurity and STEM, Building Communities Without Gatekeeping, From Packet Capture to Incident Response and Ethical Hacking, Connecting Security Practitioners Worldwide, Creating Cyber Sisterhood Bonds and Lifelong Relationships, CTFs, Workshops, and Study Groups, Training, Conferences, and Mentorship, K-12 STEM and University Club Inclusion, Scholarships, Networking, and Career Pipelines, Shifting to Close the Gender Diversity Gap, Commitment, Leadership, Dedication" />
 </p>
 
-*An awesome curated directory of global associations, regional communities, U.S. state chapters, university clubs, K–12 STEM programs, training accelerators, conferences, and media for and empowering women and girls in cybersecurity.*
+*✨ An awesome curated directory of global associations, regional communities, U.S. state chapters, university clubs, K–12 STEM programs, training accelerators, conferences, and media for and empowering women and girls in cybersecurity.*
 
 <table>
   <tr>
