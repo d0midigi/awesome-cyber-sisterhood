@@ -58,13 +58,11 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <img src="images/thumb1.png" alt="Project 1 Preview" width="100%">
       <h3>Project One</h3>
       <p>Brief summary of the project or resource.</p>
       <a href="https://example.com"><b>Explore →</b></a>
     </td>
     <td width="50%" valign="top">
-      <img src="images/thumb2.png" alt="Project 2 Preview" width="100%">
       <h3>Project Two</h3>
       <p>Brief summary of the project or resource.</p>
       <a href="https://example.com"><b>Explore →</b></a>
