@@ -19,29 +19,15 @@ An awesome curated directory of global associations, regional communities, U.S. 
   <tr>
     <td width="950" valign="top">
       <h2>📌 Purpose of Awesome Cyber Sisterhood (ACS)</h2>
-      <p>The global movement of women in tech is rapidly transforming the modern technology industry. Women and girls are making their mark across every corner of tech and STEM - from writing code and running network cables to triaging cyber incidents and leading IT operations. Cultural shifts, broader education access, and rising industry demand are driving <strong>women into high-impact technical roles across the entire cybersecurity and tech sector</strong>.
-</p>
-    </td>
-  </tr>
-</table>
-
-<table>
-  <tr>
-    <td width="950" valign="top">
-      <h2>📌 Purpose of Awesome Cyber Sisterhood (ACS)</h2>
-      <p>The global movement of women in tech is rapidly transforming the modern technology industry. Women and girls are making their mark across every corner of tech and STEM - from writing code and running network cables to triaging cyber incidents and leading IT operations. Cultural shifts, broader education access, and rising industry demand are driving <strong>women into high-impact technical roles across the entire cybersecurity and tech sector</strong>.
-</p><p>
-In an industry where men are still the majority, <strong>Awesome Cyber Sisterhood (ACS)</strong> was built as a practical, community-driven directory designed to connect women and girls with the right people, training, communities, and spaces that accelerate technical careers.</p><p>This isn't about gatekeeping or special treatment - it's about <strong>access</strong>. Backed by 20 years of hands-on industry perspective, this repository cuts through the noise and nonsense to highlight active communities, hands-on learning platforms, scholarships, and local chapters, where women and girls can swap insights, sharpen real skills, and thrive without the friction of being "the only one in the room."</p><p>
-<strong>My goal is simple:</strong> to amplify technical excellence until "women in tech" is no longer a niche category - just the norm.</p>
-      <p>
+      <p>The global movement of women in tech is rapidly transforming the modern technology industry. Women and girls are making their mark across every corner of tech and STEM - from writing code and running network cables to triaging cyber incidents and leading IT operations. Cultural shifts, broader education access, and rising industry demand are driving <strong>women into high-impact technical roles across the entire cybersecurity and tech sector.</strong></p>
+      <p>In an industry where men are still the majority, <strong>Awesome Cyber Sisterhood (ACS)</strong> was built as a practical, community-driven directory designed to connect women and girls with the right people, training, communities, and spaces that accelerate technical careers.</p>
+      <p>This isn't about gatekeeping or special treatment - it's about <strong>access</strong>. Built by someone with 20 years of hands-on industry perspective and experience in offensive and defensive cyberspace operations, this repository cuts through the noise and nonsense to highlight active communities, hands-on learning platforms, scholarships, and local chapters, where women and girls can swap insights, sharpen real skills, and thrive without the friction of being "the only one in the room."</p>
+      <p><strong>My goal is simple:</strong> to amplify technical excellence until "women in tech" is no longer a niche category - just the norm.</p>
     </td>
   </tr>
 </table>
 
 
-
-
-*A curated directory of global associations, K-12 STEM programs, state chapters, conferences, and media empowering women and girls in cybersecurity and tech.*
 
 # · ACS Contents· 
 A quick rundown to guide you.
