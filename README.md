@@ -13,7 +13,6 @@
   <img src="img/repo-note-disclaimer.png" alt="Repo Note and Disclaimer" width="745" height="550" />
 </p>
 
-An awesome curated directory of global associations, regional communities, U.S. state chapters, university clubs, K–12 STEM programs, training accelerators, conferences, and media for and empowering women and girls in cybersecurity.
 
 <table>
   <tr>
