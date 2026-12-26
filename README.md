@@ -9,82 +9,14 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=900&color=B026FF&center=true&vcenter=true&width=1000&lines=Representing+Women+and+Girls+in+Cybersecurity+and+STEM;Building+Communities+Without+Gatekeeping;From+Packet+Capture+to+Incident+Response+and+Ethical+Hacking;Connecting+Security+Practitioners+Worldwide;Creating+Cyber+Sisterhood+Bonds+and+Lifelong+Relationships;CTFs,+Workshops,+and+Study+Groups;Training,+Conferences,+and+Mentorship;K-12+STEM+and+University+Club+Inclusion;Scholarships,+Networking,+and+Career+Pipelines;Shifting+to+Close+the+Gender+Diversity+Gap;Commitment,+Leadership,+Dedication" alt="Representing Women and Girls in Cybersecurity and STEM, Building Communities Without Gatekeeping, From Packet Capture to Incident Response and Ethical Hacking, Connecting Security Practitioners Worldwide, Creating Cyber Sisterhood Bonds and Lifelong Relationships, CTFs, Workshops, and Study Groups, Training, Conferences, and Mentorship, K-12 STEM and University Club Inclusion, Scholarships, Networking, and Career Pipelines, Shifting to Close the Gender Diversity Gap, Commitment, Leadership, Dedication" />
 </p>
 
-*✨ An awesome curated directory of global associations, regional communities, U.S. state chapters, university clubs, K–12 STEM programs, training accelerators, conferences, and media for and empowering women and girls in cybersecurity.*
+✨ An awesome curated directory of global associations, regional communities, U.S. state chapters, university clubs, K–12 STEM programs, training accelerators, conferences, and media for and empowering women and girls in cybersecurity.
 
 <table>
   <tr>
-    <td width="33%" valign="top">
-      <h3>Card One</h3>
-      <p>Description for the first item. GitHub adds cell borders and padding automatically.</p>
-      <a href="https://example.com"><b>View Project →</b></a>
-    </td>
-    <td width="33%" valign="top">
-      <h3>Card Two</h3>
-      <p>Description for the second item. Keep descriptions roughly similar in length for a clean grid.</p>
-      <a href="https://example.com"><b>View Project →</b></a>
-    </td>
-    <td width="33%" valign="top">
-      <h3>Card Three</h3>
-      <p>Description for the third item.</p>
-      <a href="https://example.com"><b>View Project →</b></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="33%" valign="top">
-      <h3>Card Four</h3>
-      <p>Start a new <code>&lt;tr&gt;</code> tag whenever you want a new row of cards.</p>
-      <a href="https://example.com"><b>View Project →</b></a>
-    </td>
-    <td width="33%" valign="top">
-      <h3>Card Five</h3>
-      <p>Description for the fifth item.</p>
-      <a href="https://example.com"><b>View Project →</b></a>
-    </td>
-    <td width="33%" valign="top">
-      <h3>Card Six</h3>
-      <p>Description for the sixth item.</p>
-      <a href="https://example.com"><b>View Project →</b></a>
-    </td>
-  </tr>
-</table>
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Project One</h3>
-      <p>Brief summary of the project or resource.</p>
-      <a href="https://example.com"><b>Explore →</b></a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Project Two</h3>
-      <p>Brief summary of the project or resource.</p>
-      <a href="https://example.com"><b>Explore →</b></a>
-    </td>
-  </tr>
-</table>
-
-<table>
-  <tr>
-    <td width="48%" valign="top">
-      <h3>Left Card</h3>
-      <p>This card is separated from the right card by an empty spacer column.</p>
-    </td>
-    <td width="4%"></td>
-    <td width="48%" valign="top">
-      <h3>Right Card</h3>
-      <p>The spacer cell creates a visual gap, though GitHub still draws borders around it.</p>
-    </td>
-  </tr>
-</table>
-
-
-
-
-<table>
-  <tr>
-    <td width="350" valign="top">
-      <h3>Card Title</h3>
-      <p>GitHub automatically renders a subtle border and padding around table cells, giving you a reliable card layout without inline CSS.</p>
-      <a href="https://example.com"><b>Learn More →</b></a>
+    <td width="950" valign="top">
+      <h3>✨ Purpose of Awesome Cyber Sisterhood (ACS)</h3>
+      <p>The global movement of women in tech is rapidly transforming the modern technology industry. Women and girls are making their mark across every corner of tech and STEM - from writing code and running network cables to triaging cyber incidents and leading IT operations. Cultural shifts, broader education access, and rising industry demand are driving <strong>women into high-impact technical roles across the entire cybersecurity and tech sector</strong>.
+</p>
     </td>
   </tr>
 </table>
