@@ -42,6 +42,7 @@ A quick rundown to guide you.
 - [Training, Scholarships & Accelerators](#training-scholarships--accelerators)
 - [Conferences & Events](#conferences--events)
 - [U.S. State-by-State Chapters & Student Clubs](#us-state-by-state-chapters--student-clubs)
+- [Recommended Reading](#recommended-reading)
 - [YouTube Channels](#youtube-channels)
 - [Interesting Reads](#interesting-reads)
 - [Podcasts](#podcasts)
@@ -288,6 +289,600 @@ Quick tidbits of useful information.
 - **Texas** - [WSC Dallas Chapter](https://womenscyberjutsu.org), [WSC Alamo (San Antonio)–Women's Society of Cyberjutsu Groups](https://womenscyberjutsu.org), [WSC Houston–Women's Society of Cyberjutsu Groups](https://womenscyberjutsu.org), [WiCyS Austin Affiliate Site](https://www.wicys.org/wicys-austin-affiliate/), [WiCyS Official Directory Page](https://wicys.org), [WiCyS DFW](https://www.wicys.org/wicys-dallas-fort-worth-affiliate/), [WiCyS Official Directory Page](https://wicys.org), [WiCyS Houston](https://www.wicys.org/wicys-houston-affiliate/), [UTSA WiCyS–RowdyLink Organization Page](https://campuslabs.com), [Texas A&M WiCyS–TAMU Get Involved Organization Page](https://getinvolved.tamu.edu/org/wicys), [UT Dallas WiCyS](https://jonssonstuco.utdallas.edu/organization-directory/women-in-cybersecurity/)
 - **Virginia** - [SC Northern Virginia–Women's Society of Cyberjutsu (HQ / NoVA)](https://womenscyberjutsu.org), [WiCyS Virginia](https://wicys.org), [ISSA Northern Virginia WIS (ISSA-NOVA) Women in Security](http://issa-nova.org), [Virginia Tech WiCyS](https://wicys.org), [George Mason University WiCyS (GMU Mason360 Organization Page)](https://gmu.edu), [James Madison University WiCyS](https://wicys.org)
 - **Washington** - [WiCyS Pacific Northwest (Seattle/Bellevue)](https://www.wicys.org/wicys-western-washington/), [WISP Seattle](https://www.wisporg.com/local-group-seattle), [University of Washington WiCyS](https://www.instagram.com/wicys.uw/), [Western Washington University WiCyS](https://cs.wwu.edu/department-clubs).
+
+---
+
+## Recommended Reading
+<table>
+  <tr>
+    <td width="950" valign="top">
+      <ul>
+        <li><strong>Women's International Cybersecurity Challenge (WICC)-Investing in Women's Cybersecurity Future-Sponsorship Opportunities</strong> - An official sponsorship brochure outlining partnership tiers, challenge category sponsorships, and brand visibility opportunities for organizations supporting the inaugural international women's CTF and cyber competition in Dubai.</li></ul>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="950" valign="top">
+      <ul>
+        <li><strong>Women, Peace, and Cybersecurity-New Lines Institute</strong> - A policy dossier examining the intersection of the Women, Peace, and Security (WPS) agenda and cyberspace, offering actionable recommendations for integrating gender analysis into national and international cyber strategies.</li></ul>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="950" valign="top">
+      <ul>
+        <li><strong>Women, Peace, and Cybersecurity-Widening the Security Discourse by Bringing Cybersecurity Into the UN
+</strong> - A policy brief exploring how United Nations cyber diplomacy and international security frameworks can incorporate gender perspectives and women's participation.</li></ul>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="950" valign="top">
+      <ul>
+        <li><strong>Women Reshaping the Cybersecurity on the Five Things You Need to Create a Highly Successful Career in the Cybersecurity Field</strong> - A career-focused guide highlighting five core pillars-such as continuous learning, mentorship, confidence, and networking-needed for women to build and sustain thriving cybersecurity careers.</li></ul>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="950" valign="top">
+      <ul>
+        <li><strong>Women Know Cyber-100 Fascinating Females Fighting Cybercrime</strong> - A biographical compendium profiling 100 influential women across government, enterprise, and research - including CISOs, hackers, cyber attorneys, and educators-who are leading the fight against cybercrime.</li></ul>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="950" valign="top">
+      <ul>
+        <li><strong>Women in Security-Striving for Gender Balance in Cyber Security</strong> - An industry report examining the structural barriers behind female underrepresentation in information security and outlining practical steps organizations can take to achieve gender parity.</li></ul>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="950" valign="top">
+      <ul>
+        <li><strong>Women In Cybersecurity-Wichita State University</strong> - An academic resource and program overview highlighting Wichita State University's initiatives, degree pathways, and student support networks for women pursuing cybersecurity.</li></ul>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="950" valign="top">
+      <ul>
+        <li><strong>Women In Cybersecurity-Spanning the Career Life Cycle-A SANS Survey</strong> - A SANS research whitepaper analyzing the career trajectories, educational backgrounds, certification milestones, and mentorship experiences of women across every stage of the infosec lifecycle.</li></ul>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="950" valign="top">
+      <ul>
+        <li><strong>Women In Cybersecurity-Fellowship on Global Trends</strong> - A report summarizing insights from an international fellowship program on emerging global cyber threats, workforce development, and women's leadership in digital security.</li></ul>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="950" valign="top">
+      <ul>
+        <li><strong>Women In Cybersecurity-Challenges, Successes, and Future Insights-Empowering Women in Cybersecurity Project-British Council</strong> - A project report from the British Council's Her Cyber Initiative evaluating the obstacles women face entering the field alongside lessons learned from mentorship, certification, and leadership training programs.</li></ul>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="950" valign="top">
+      <ul>
+        <li><strong>Women In Cybersecurity Workforce 2025-A Comprehensive Report on Representation, Career Pathways, and Industry Challenges Facing Women in Cybersecurity Today</strong> - A data-driven workforce study breaking down 2025 representation metrics, salary benchmarks, leadership gaps, and both traditional and non-traditional entry pathways for women in cyber.</li></ul>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="950" valign="top">
+      <ul>
+        <li><strong>Women In Cyber-A Newsletter by the UNODC Global Program on Cybercrime</strong> - An official United Nations Office on Drugs and Crime (UNODC) publication spotlighting global initiatives, capacity building workshops, and female practitioners combating cybercrime worldwide.</li></ul>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="950" valign="top">
+      <ul>
+        <li><strong>Women In Cyber-A Manifesto for Today-Concordia-Women4Cyber</strong> - A collaborative European roadmap from CONCORDIA and Women4Cyber outlining concrete actions across education, industry, investment, research, and policy to close the cybersecurity gender gap.</li></ul>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="950" valign="top">
+      <ul>
+        <li><strong>Women and Modern Cybersecurity</strong> - An overview exploring the evolving role of women in contemporary security operations, risk management, and cyber defense.</li></ul>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="950" valign="top">
+      <ul>
+        <li><strong>Why Soft Skills Matter for Women in Cybersecurity-Journal of Computer Information Systems</strong> - A peer-reviewed academic study examining the career journeys of female cybersecurity leaders to show how communication, emotional intelligence, and strategic leadership drive career advancement alongside technical expertise.</li></ul>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="950" valign="top">
+      <ul>
+        <li><strong>Why Gender Matters in International Cyber Security-APC</strong> - A foundational report by the Association for Progressive Communications (APC) and WILPF analyzing how cyber operations, data breaches, and online harassment disproportionally impact women and gender minorities, advocating for human-rights-based cyber policies.
+</li></ul>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="950" valign="top">
+      <ul>
+        <li><strong>Why Gender Diversity in Cybersecurity Matters to the Business-Filling the Skills Gap by Closing the Gender Gap</strong> - A business-case whitepaper demonstrating how recruiting, retaining, and advancing women directly helps organizations solve critical cyber talent shortages and improve security outcomes.</li></ul>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="950" valign="top">
+      <ul>
+        <li><strong>Where Are All The Women in IT At?-Kaspersky</strong> - A global survey report by Kaspersky investigating workplace demographics, team dynamics, and cultural barriers affecting women in IT and cybersecurity roles.
+</li></ul>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="950" valign="top">
+      <ul>
+        <li><strong>Using Playable Case Studies to Influence Teenage Girls' Self-Efficacy and Interest in Cybersecurity</strong> - An educational research thesis evaluating how interactive, alternate-reality cybersecurity simulations help middle and high school girls build confidence and realistic interest in security analyst careers.</li></ul>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="950" valign="top">
+      <ul>
+        <li><strong>Tomorrow's Cyber Heroines-The Importance of Attracting Young African Women and Girls to Join the Cybersecurity Industry</strong> - A research study by KnowBe4 Africa, CyberHeroines, and Infosphere surveying teachers across 14 African nations to examine the educational, cultural, and access barriers holding girls back from STEM and outlining grassroots ways to inspire future female cyber leaders.</li></ul>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="950" valign="top">
+      <ul>
+        <li><strong>Importance of Purple Teams Among Cybersecurity Professionals</strong> - A technical and operational guide explaining how uniting offensive (Red Team) and defensive (Blue Team) practitioners improves threat detection, sharpens adversary emulation, and breaks down silos across security operations.</li></ul>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="950" valign="top">
+      <ul>
+        <li><strong>Understanding Hacking-Addressing Sexism in Hacktivist Communities to Expand Options for Electronic Civil Disobedience</strong> - An academic honors thesis analyzing how gender dynamics and sexism shape hacktivist spaces, exploring how inclusive participation broadens non-destructive electronic civil disobedience and digital activism.</li></ul>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="950" valign="top">
+      <ul>
+        <li><strong>The Underrepresentation of Black Females in Cybersecurity</strong> - A workforce and equity analysis examining the compounded racial and gender barriers Black women face in entering, advancing, and staying in infosec, alongside recommendations for mentorship and institutional change.</li></ul>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="950" valign="top">
+      <ul>
+        <li><strong>The Transgressive Girl</strong> - A feminist media and digital culture essay by Nicole Killian examining 1990s cyber-culture and pop-cultural depictions of young female hackers who subvert male-dominated online spaces and claim digital agency.</li></ul>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="950" valign="top">
+      <ul>
+        <li><strong>The Mid-Career Exodus-Why Women Leave Tech and What It Would Take to Bring Them Back</strong> - A retention study investigating the primary drivers behind mid-career attrition among women in technology-such as stalled advancement, burnout, and workplace culture-and outlining concrete returnship and leadership strategies to bring them back.</li></ul>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="950" valign="top">
+      <ul>
+        <li><strong>The Cybersecurity Competition Experience-Perceptions From Cybersecurity Workers</strong> - A workforce research study evaluating how Capture the Flag (CTF) events and cyber competitions influence skills development, confidence, hiring readiness, and sense of belonging among female security practitioners.</li></ul>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="950" valign="top">
+      <ul>
+        <li><strong>Strategic Cybersecurity Talent Framework White Paper-World Economic Forum (WEF)</strong> - A global whitepaper developed by the World Economic Forum (WEF) and 50+ partner organizations presenting a four-pillar blueprint to attract, educate, recruit, and retain diverse talent-including women and non-traditional candidates-to close the global cyber workforce gap.</li></ul>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="950" valign="top">
+      <ul>
+        <li><strong>Solving the Equation-The Variables for Women's Success in Engineering and Computing</strong> - A landmark research report by the American Association of University Women (AAUW) identifying the social, educational, and workplace factors-from implicit bias to departmental culture-that determine whether women persist in computing and engineering careers.</li></ul>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="950" valign="top">
+      <ul>
+        <li><strong>Point of View (POV) Reimaged-Women In Cybersecurity-Unlocking a More Resilient and Secure Future-Deloitte</strong> - A Deloitte executive prospective piece highlighting how diverse leadership, inclusive hiring, and cross-functional talent pipelines strengthen organizational cyber resilience.</li></ul>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="950" valign="top">
+      <ul>
+        <li><strong>Operationalizing Welcoming In Cybersecurity Communities-How Organizers Try to Shape Culture</strong> - A community-research paper examining the practical policies, onboarding practices, and behavioral norms conference and meetup organizers use to foster genuinely inclusive environments for newcomers and underrepresented groups.</li></ul>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="950" valign="top">
+      <ul>
+        <li><strong>Meet the Women Protecting Your Data-Six Cybersecurity Pros on Creating Gender Equality in the Industry</strong> - A roundtable-style feature profiling six female security practitioners who share their career journeys, lessons learned on the front lines, and actionable advice for advancing gender equity in infosec.</li></ul>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="950" valign="top">
+      <ul>
+        <li><strong>Mainstreaming Gender In Cybersecurity-A Compendium of Good Practices</strong> - A multistakeholder guide by UNIDIR and the Stimson Center compiling practical lessons, international legal frameworks, and national policy recommendations for integrating gender perspectives into cybersecurity governance and capacity building.</li></ul>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="950" valign="top">
+      <ul>
+        <li><strong>Leveling Up-EmTech Education Providing New Pathway Opportunities in IT for Women At Any Stage of Their Careers</strong> - A conference panel paper exploring how emerging technology (EmTech) education in cybersecurity, cloud, and AI creates accessible entry and re-entry pipelines for recent graduates, career-changers, and returning women.
+</li></ul>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="950" valign="top">
+      <ul>
+        <li><strong>Journal of Women and Minorities in Technology</strong> - An academic journal issue featuring peer-reviewed research on equity, educational retention, mentorship, and career advancement for women and underrepresented minorities across computing and technology fields.</li></ul>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="950" valign="top">
+      <ul>
+        <li><strong>Journal of Cybersecurity Education, Research, and Practice Toward a Student-Ready Cybersecurity Program - Findings From a Survey of STEM Students</strong> - An empirical study surveying college STEM students to identify gaps in academic advising, mentorship, and workforce preparation - offering evidence-based recommendations to make university cyber programs more inclusive.</li></ul>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="950" valign="top">
+      <ul>
+        <li><strong>Influencing the Future-Adolescent Girls' Perceptions of Cybersecurity Careers-Dakota State University</strong> - A qualitative research study introducing the SCCIF model to show how schools, family, community groups, and media shape middle school girls' interest in-or hesitation toward-cybersecurity careers.</li></ul>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="950" valign="top">
+      <ul>
+        <li><strong>Increasing the Representation of Women in Cybersecurity</strong> - A workforce report examining systemic recruitment and retention barriers in infosec and outlining actionable hiring, mentorship, and workplace culture reforms to expand female representation.</li></ul>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="950" valign="top">
+      <ul>
+        <li><strong>Increasing Female Participation in Cybersecurity Pathways-A Systemic Review of School Outreach Initiatives</strong> - A systematic literature review evaluating K-12 cybersecurity camps, competitions, and classroom interventions to determine which outreach strategies most effectively boost girls' long-term participation.</li></ul>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="950" valign="top">
+      <ul>
+        <li><strong>Her CyberTracks-Cybersecurity capacity Building Program for Women-Promoting the Equal, Full, and Meaningful Representation of Women in Cybersecurity</strong> - An international ITU capacity-building initiative overview detailing training tracks in cyber diplomacy, incident response, criminal justice, and AI designed to empower women in underrepresented regions.</li></ul>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="950" valign="top">
+      <ul>
+        <li><strong>Gender Perspectives on Cyber Capacity Building at the OEWG and Beyond-Australian Government</strong> - A UN Open-Ended Working Group (OEWG) concept note co-hosted by Australia and Germany examining how gender-responsive cyber capacity building and fellowship strengthen women's participation in global cyber diplomacy.</li></ul>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="950" valign="top">
+      <ul>
+        <li><strong>Gender Inequity in Cybersecurity-Exploring the Opportunities and Progression in Albania-National Cyber Security Authority Albania</strong> - A regional analysis examining career progression, institutional challenges, and emerging opportunities for women working within Albania's cybersecurity ecosystem.</li></ul>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="950" valign="top">
+      <ul>
+        <li><strong>Gender Equality, Cybersecurity, and Security Sector Governance-Understanding the Role of Gender in Cybersecurity Governance</strong> - A foundational DCAF report explaining how democratic governance principles-such as accountability, participation, and the rule of law - connect gender equality to more effective national and international cybersecurity.</li></ul>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="950" valign="top">
+      <ul>
+        <li><strong>Feminist Hackerspace as a Place of Infrastructure Production</strong> - A research paper analyzing how women-and trans-led hackerspaces foster mutual aid, collaborative hardware/software creations, and inclusive technical infrastructure outside traditional male-dominated maker spaces.</li></ul>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="950" valign="top">
+      <ul>
+        <li><strong>European Commission Policy Brief-Addressing Gender Attitude Gaps in Cybersecurity Career Intentions</strong> - A European policy brief outlining six targeted interventions-from early girls' bootcamps and gender-aware career counseling to flexible workplace policies-to close the attitudinal gap keeping women from pursuing cyber roles.</li></ul>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="950" valign="top">
+      <ul>
+        <li><strong>Empowering Women Through Cyber Security</strong> - A capacity-building overview highlighting how digital safety education, technical upskilling, and community support networks create economic and leadership opportunities for women.</li></ul>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="950" valign="top">
+      <ul>
+        <li><strong>Empowering Women in Cybersecurity-Navigating Challenges for a Resilient Digital Future</strong> - A strategic report exploring the career hurdles women face in infosec alongside practical frameworks for mentorship, leadership development, and organizational resilience.</li></ul>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="950" valign="top">
+      <ul>
+        <li><strong>Designing GenAI Mentoring for Women Cybersecurity Students-Supporting Confidence, Engagement, and Workforce Transitions</strong> - A higher-education research paper presenting a generative AI mentoring framework tailored to build self-efficacy, belonging, and career-transition readiness among female cybersecurity students.</li></ul>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="950" valign="top">
+      <ul>
+        <li><strong>CyberShikshaa - Skilling & Empowering Women In Cybersecurity</strong> - A program report from Microsoft and the Data Security Council of India (DSCI) chronicling how free technical training, privacy certifications, and "Women on Break" returnships launch women from underserved communities into infosec careers.</li></ul>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="950" valign="top">
+      <ul>
+        <li><strong>Cybersecurity Awareness and Digital Literacy for Women</strong> - A practical educational guide focused on equipping women with foundational cyber hygiene, threat awareness, and digital literacy skills to navigate online spaces safely.</li></ul>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="950" valign="top">
+      <ul>
+        <li><strong>Cyber Pathways for Women Fact Sheet</strong> - A quick-reference fact sheet summarizing key workforce statistics, entry-level roles, certifications, and non-traditional career pathways for women entering cybersecurity.</li></ul>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="950" valign="top">
+      <ul>
+        <li><strong>Checking In-Are Women Advancing in Information Security</strong> - An industry check-in report by K logix featuring CISO interviews and workforce data assessing progress, persistent bottlenecks, and successful team-building models for women in infosec.</li></ul>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="950" valign="top">
+      <ul>
+        <li><strong>Bridging the Gap-Boosting Women's Representation and Leadership in Cybersecurity</strong> - A leadership and talent-pipeline report detailing strategies to close the mid-to-senior management gap for women in information security.</li></ul>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="950" valign="top">
+      <ul>
+        <li><strong>What Can Cybersecurity Leaders Do to Bring More Women and Girls Into and Up Through Cybersecurity?</strong> - An executive action guide offering concrete leadership steps-such as bias-free job descriptions, sponsorship, and K-12 outreach-to recruit, retain, and promote women into senior security roles.</li></ul>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="950" valign="top">
+      <ul>
+        <li><strong>Breaking the Firewall to Girls' Cybersecurity Access</strong> - A Girl Scouts of the USA whitepaper examining how early badge programs, hands-on cyber challenges, and industry partnerships dismantle gender and geographic barriers for K-12 girls.</li></ul>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="950" valign="top">
+      <ul>
+        <li><strong>The Beautiful Warriors - Technofeminist Praxis in the 21st Century</strong> - An anthology edited by Cornelia Sollfrank bringing together essays on feminist hacking, codes of conduct, and activist interventions that challenge patriarchal structures in digital technologies.</li></ul>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="950" valign="top">
+      <ul>
+        <li><strong>Agents of Change - Women in the Information Security Profession - The (ISC)2 Global Information Security Workforce Subreport</strong> - A landmark (ISC)2 workforce subreport analyzing female representation, compensation, education levels, and the strategic value of communication and leadership skills in infosec.</li></ul>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="950" valign="top">
+      <ul>
+        <li><strong>Advancing Technical Women in Cybersecurity-Women's Society of Cyberjutsu Sponsorship Overview</strong> - A partnership and program overview from the Women's Society of Cyberjutsu (WSC) outlining sponsorship opportunities for SANS immersion academies, virtual labs, Black Hat/DEFCON scholarships, and competition platforms.</li></ul>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="950" valign="top">
+      <ul>
+        <li><strong>A Survey of Cybersecurity Professionals' Perceptions and Experiences of Safety Belonging in the Community</strong> - A USENIX SOUPS research study surveying 342 practitioners that documents higher rates of harassment among women alongside low psychological safety across the field, offering recommendations for community organizers.</li></ul>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="950" valign="top">
+      <ul>
+        <li><strong>A Study of Female Cybersecurity Professionals-Issues in Information Systems</strong> - A peer-reviewed study examining the motivations, workplace experiences, mentor relationships, and retention factors reported by women working in cybersecurity.</li></ul>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="950" valign="top">
+      <ul>
+        <li><strong>A New Approach for Cybersecurity Workforce Development</strong> - A strategic workforce paper proposing skills-based hiring, cross-disciplinary training, and inclusive talent pipelines to address persistent cybersecurity staffing shortages.</li></ul>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="950" valign="top">
+      <ul>
+        <li><strong>A Gender Mainstreaming Toolkit - Gender Equality and Cybersecurity</strong> - A practical Cyber4Dev and EU Cybernet toolkit providing checklists, guiding questions, and operational frameworks to embed gender equality into national cyber strategies and capacity building projects.</li></ul>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="950" valign="top">
+      <ul>
+        <li><strong>2025 WiCyS Talent Study Update - Executive Update</strong> - An executive summary from Women in Cybersecurity (WiCyS), N2K Networks, and Skrillex evaluating 604 members across the NIST NICE Workforce Framework, highlighting standout proficiency in executive cyber leadership, operational planning, and governance.</li></ul>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="950" valign="top">
+      <ul>
+        <li><strong>Women in Cybersecurity A Progressive Movement</strong> - An overview tracing the growth of women-led infosec communities, advocacy networks, and industry initiatives driving cultural and demographic progress in cybersecurity.</li></ul>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="950" valign="top">
+      <ul>
+        <li><strong>Internet In The Feminine - Using Feminine Strategies in Hacker Culture</strong> - A sociological study examining how female hackers and digital collectives adopt collaborative, non-hierarchical strategies to navigate and reshape traditional hacker culture.</li></ul>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="950" valign="top">
+      <ul>
+        <li><strong>Hacking Culture, Not Devices-Access and Recognition in Feminist Hackerspaces</strong> - An ACM CSCW research paper investigating how feminist hackerspaces in the Pacific Northwest redefine hacking and making to prioritize visibility, mutual support, and creative agency for women.</li></ul>
+    </td>
+  </tr>
+</table>
+
+---
 
 ## · YouTube Channels ·
 - **Cyber Queen** - Technical skills, career advice, and entry pathways for women breaking into cybersecurity.
