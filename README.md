@@ -293,6 +293,22 @@ Quick tidbits of useful information.
 ---
 
 ## Recommended Reading
+
+<table>
+  <tr>
+    <td width="950" valign="top">
+      <ul>
+        <li>
+          <a href="./recommended-reading/Designing%20GenAI%20Mentoring%20for%20Women%20Cybersecurity%20Students-Supporting%20Confidence%2C%20Engagement%2C%20and%20Workforce%20Transitions.pdf?raw=true"><strong>Designing GenAI Mentoring for Women Cybersecurity Students-Supporting Confidence, Engagement, and Workforce Transitions</strong></a> - A higher-education research paper presenting a generative AI mentoring framework tailored to build self-efficacy, belonging, and career-transition readiness among female cybersecurity students.
+        </li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+
+
+
 <table>
   <tr>
     <td width="950" valign="top">
