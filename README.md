@@ -711,13 +711,13 @@ Quick tidbits of useful information.
 
 ---
 
-## Recommended Reading
+## · Recommended Reading ·
 <a name="recommended-reading"></a>
 <table>
   <tr>
     <td width="950" valign="top">
       <ul>
-        <li><a href="./recommended-reading/2025-WiCyS-Talent-Study-Update-Executive-Update.pdf?raw=true"><strong>🗎 2025 WiCyS Talent Study Update - Executive Update</strong></a> - An executive summary from Women in CyberSecurity (WiCyS), N2K Networks, and skillrex evaluating 604 members across the NICE Workforce Framework, highlighting standout proficiency in executive cyber leadership, operational planning, and governance.</li></ul>
+        <li>🗎<a href="./recommended-reading/2025-WiCyS-Talent-Study-Update-Executive-Update.pdf?raw=true"><strong>2025 WiCyS Talent Study Update - Executive Update</strong></a> - An executive summary from Women in CyberSecurity (WiCyS), N2K Networks, and skillrex evaluating 604 members across the NICE Workforce Framework, highlighting standout proficiency in executive cyber leadership, operational planning, and governance.</li></ul>
     </td>
   </tr>
 </table>  
