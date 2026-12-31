@@ -139,7 +139,7 @@ Quick tidbits of useful information.
 <table>
   <tr>
     <td width="950" valign="top">
-      <h2>📌 Global and International Organizations</h2>  
+      <h2>📌 Global and International Associations</h2>  
 <ul>
   <li><a href="https://www.baesystems.com/en-us/who-we-are/electronic-systems/community-investment/stem-outreach/women-in-technology">Women in Technology (WiT) - BAE Systems</a> - Women in Technology (WiT) is a collaborative effort between local area high schools and BAE Systems' Aerospace & Mission Systems sector.</li>
   <li><a href="https://www.blackgirlshack.org/">BlackGirlsHack Foundation</a> - Nonprofit providing hands-on offensive and defensive technical training, certification study groups, lab access, and youth outreach for Black women and girls.</li>
