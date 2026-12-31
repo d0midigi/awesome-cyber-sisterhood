@@ -32,26 +32,25 @@
 # · ACS Contents· 
 A quick rundown to guide you.
 - [ACS General Resources](#acs-general-resources)
-- [Women in Tech Events: What to Expect & How to Prepare](#women-in-tech-events-what-to-expect--how-to-prepare)
-- [Quick Links to Locate Women in Tech in a City Near You!](#quick-links-to-locate-women-in-tech-in-a-city-near-you)
-- [Global & International Associations](#global--international-associations)
+- [Women in Tech Events: What to Expect & How to Prepare](#women-in-tech-events)
+- [Quick Links to Locate Women in Tech in a City Near You!](#quick-links)
+- [Global & International Associations](#global-international-associations)
 - [Regional Associations](#regional-associations)
-  - [Africa & Middle East](#africa--middle-east)
+  - [Africa & Middle East](#africa-middle-east)
   - [Asia-Pacific](#asia-pacific)
-  - [Europe & UK](#europe--uk)
-  - [North America & Latin America](#north-america--latin-america)
-- [Youth & K–12 STEM Programs](#youth--k12-stem-programs)
-- [Training, Scholarships & Accelerators](#training-scholarships--accelerators)
-- [Conferences & Events](#conferences--events)
-- [U.S. State-by-State Chapters & Student Clubs](#us-state-by-state-chapters--student-clubs)
+  - [Europe & UK](#europe-uk)
+  - [North America & Latin America](#north-america-latin-america)
+- [Youth & K–12 STEM Programs](#youth-k-12-stem-programs)
+- [Training, Scholarships & Accelerators](#training-scholarships-accelerators)
+- [Conferences & Events](#conferences-events)
+- [U.S. State-by-State Chapters & Student Clubs](#us-state-by-state-chapters)
 - [Recommended Reading](#recommended-reading)
 - [YouTube Channels](#youtube-channels)
-- [Interesting Reads](#interesting-reads)
 - [Podcasts](#podcasts)
 - [Contributing](#contributing)
 
 ---
-
+<a name="acs-general-resources"></a>
 ## · ACS General Resources ·
 Quick tidbits of useful information.
 - **Women in Tech:** [Statistics](https://www.womentech.net/women-technology-statistics)
@@ -114,6 +113,7 @@ Quick tidbits of useful information.
 
 ---
 
+<a name="quick-links"></a>
 <table>
   <tr>
     <td width="950" valign="top">
@@ -135,6 +135,7 @@ Quick tidbits of useful information.
 
 ---   
 
+<a name="global-international-associations"></a>
 <table>
   <tr>
     <td width="950" valign="top">
@@ -165,6 +166,8 @@ Quick tidbits of useful information.
 
 ---
 
+<a name="regional-associations"></a>
+<a name="africa-middle-east"></a>
 <table>
   <tr>
     <td width="950" valign="top">
@@ -180,6 +183,7 @@ Quick tidbits of useful information.
 
 ---
   
+<a name="asia-pacific"></a>
 <table>
   <tr>
     <td width="950" valign="top">
@@ -195,6 +199,7 @@ Quick tidbits of useful information.
 
 ---
 
+<a name="europe-uk"></a>
 <table>
   <tr>
     <td width="950" valign="top">
@@ -212,7 +217,7 @@ Quick tidbits of useful information.
 
 ---
 
-
+<a name="north-america-latin-america"></a>
 <table>
   <tr>
     <td width="950" valign="top">
@@ -238,6 +243,7 @@ Quick tidbits of useful information.
 
 ---
 
+<a name="youth-k-12-stem-programs"></a>
 <table>
   <tr>
     <td width="950" valign="top">
@@ -258,7 +264,7 @@ Quick tidbits of useful information.
 
 ---
 
-
+<a name="training-scholarships-accelerators"></a>
 <table>
   <tr>
     <td width="950" valign="top">
@@ -275,6 +281,7 @@ Quick tidbits of useful information.
 
 ---
 
+<a name="conferences-events"></a>
 <table>
   <tr>
     <td width="950" valign="top">
@@ -291,11 +298,11 @@ Quick tidbits of useful information.
 
 ---
 
-
+<a name="us-state-by-state-chapters"></a>
 <table>
   <tr>
     <td width="950" valign="top">
-      <h2>📌 U.S State-by-State Chapters & Clubs</h2>
+      <h2>📌 US State-by-State Chapters & Clubs</h2>
       <p><em><b>Note:</b> Most national organizations (WiCyS, WSC, WISP, ISSA WIS, BlackGirlsHack, CyberPatriot, and Girl Scouts) maintain distributed chapters across all 50 states. Below are major regional hubs and active university student chapters.</em></p>
 
 ---
@@ -705,7 +712,7 @@ Quick tidbits of useful information.
 ---
 
 ## Recommended Reading
-
+<a name="recommended-reading"></a>
 <table>
   <tr>
     <td width="950" valign="top">
@@ -1247,6 +1254,7 @@ Quick tidbits of useful information.
 
 ---
 
+<a name="youtube-channels"></a>
 <table>
   <tr>
     <td width="950" valign="top">
@@ -1265,6 +1273,7 @@ Quick tidbits of useful information.
 
 ---
 
+<a name="podcasts"></a>
 <table>
   <tr>
     <td width="950" valign="top">
@@ -1283,6 +1292,7 @@ Quick tidbits of useful information.
 
 ---
 
+<a name="contributing"></a>
 ## · Contributing ·
 Contributions are welcome! Please read the contribution guidelines before submitting a pull request to add a new organization, chapter, conference, or youth program.
 
