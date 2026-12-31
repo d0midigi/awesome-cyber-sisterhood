@@ -31,9 +31,8 @@
 
 # · ACS Contents· 
 A quick rundown to guide you.
-- [ACS General Resources](#acs-resources)
-- [Upcoming Virtual Tech Events](#upcoming-virtual-tech-events)
-- [Women in Tech Events: What to Expect & How to Prepare](#women-in-tech-events:-what-to-expect-&-how-to-prepare)
+- [ACS General Resources](#acs-general-resources)
+- [Women in Tech Events: What to Expect & How to Prepare](#women-in-tech-events-what-to-expect--how-to-prepare)
 - [Quick Links to Locate Women in Tech in a City Near You!](#quick-links-to-locate-women-in-tech-in-a-city-near-you)
 - [Global & International Associations](#global--international-associations)
 - [Regional Associations](#regional-associations)
@@ -64,7 +63,7 @@ Quick tidbits of useful information.
 - **Women in Tech:** [50+ Interview Questions and Answers](https://www.womentech.net/blog/50-top-interview-questions-and-answers-women-in-tech)
 
 ---
-
+<a name="women-in-tech-events"></a>
 <table>
   <tr>
     <td width="950" valign="top">
