@@ -1,21 +1,26 @@
-# Awesome Cybersecurity Sisterhood (ACS)
-<p>
-  <img src="img/hearts3.gif" alt="Awesome Hearts" width="145" height="150" />
-</p><p>
-  <img src="img/hearts3.gif" alt="Awesome Hearts" width="145" height="150" />
-</p><br />
 <p align="center">
   <img src="img/hearts3.gif" alt="Awesome Hearts" width="145" height="150" />
   <img src="img/hearts3.gif" alt="Second Awesome Hearts" width="145" height="150" />
+  <img src="img/hearts3.gif" alt="Third Awesome Hearts" width="145" height="150" />
+  <img src="img/hearts3.gif" alt="Fourth Awesome Hearts" width="145" height="150" />
+  <img src="img/hearts3.gif" alt="Fifth Awesome Hearts" width="145" height="150" />
 </p>
-
-
-
-<p><a href="https://github.com/sindresorhus/awesome" target="_blank" rel="noopener noreferrer"> <img src="https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg" alt="Awesome" /> </a></p>
-
-<p>
+<h1 align="center">Awesome Cybersecurity Sisterhood</h1>
+<p align="center">⋆ 𝕒 𝕘𝕦𝕥𝕥𝕖𝕣 𝕡𝕣𝕚𝕟𝕔𝕖𝕤𝕤 𝕠𝕗 𝕔𝕪𝕓𝕖𝕣 𝕔𝕣𝕖𝕒𝕥𝕚𝕠𝕟 ⋆</p>
+<p align="center">
   <img src="img/hearts3.gif" alt="Awesome Hearts" width="145" height="150" />
-</p><br />
+  <img src="img/hearts3.gif" alt="Second Awesome Hearts" width="145" height="150" />
+  <img src="img/hearts3.gif" alt="Third Awesome Hearts" width="145" height="150" />
+  <img src="img/hearts3.gif" alt="Fourth Awesome Hearts" width="145" height="150" />
+  <img src="img/hearts3.gif" alt="Fifth Awesome Hearts" width="145" height="150" />
+</p>
+<p align="center">
+<a href="https://github.com/sindresorhus/awesome" target="_blank" rel="noopener noreferrer">☆ <img src="https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg" alt="Awesome" />
+☆<a href="https://github.com/sindresorhus/awesome" target="_blank" rel="noopener noreferrer"> <img src="https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg" alt="Awesome" />
+☆<a href="https://github.com/sindresorhus/awesome" target="_blank" rel="noopener noreferrer"> <img src="https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg" alt="Awesome" />
+☆<a href="https://github.com/sindresorhus/awesome" target="_blank" rel="noopener noreferrer"> <img src="https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg" alt="Awesome" ☆ />☆
+</a></p>
+
 
 <p>
   <img src="img/awesome-cyber-sisterhood.png" alt="Awesome Cyber Sisterhood" width="745" height="550" />
@@ -66,6 +71,8 @@ A quick rundown to guide you.
 - [Podcasts](#podcasts)
 - [Contributing](#contributing)
 
+<p align="center">
+  <img src="img/hearts3.gif" alt="Awesome Hearts" width="145" height="150" /></p>
 ---
 <a name="acs-general-resources"></a>
 ## · ACS General Resources ·
@@ -78,6 +85,8 @@ Quick tidbits of useful information.
 - **Women in Tech:** [Chief in Tech Book](https://www.womentech.net/chief-in-tech-book)
 - **Women in Tech:** [50+ Interview Questions and Answers](https://www.womentech.net/blog/50-top-interview-questions-and-answers-women-in-tech)
 
+<p align="center">
+  <img src="img/hearts3.gif" alt="Awesome Hearts" width="145" height="150" /></p>
 ---
 <a name="women-in-tech-events"></a>
 <table>
@@ -102,6 +111,8 @@ Quick tidbits of useful information.
   </tr>
 </table>
 
+<p align="center">
+  <img src="img/hearts3.gif" alt="Awesome Hearts" width="145" height="150" /></p>
 ---
 
 <details>
@@ -128,6 +139,8 @@ Quick tidbits of useful information.
 > All my best, and remember to always stay safe, stay vigilant, and stay informed.
 </details>
 
+<p align="center">
+  <img src="img/hearts3.gif" alt="Awesome Hearts" width="145" height="150" /></p>
 ---
 
 <a name="quick-links"></a>
@@ -150,6 +163,8 @@ Quick tidbits of useful information.
   </tr>
 </table>
 
+<p align="center">
+  <img src="img/hearts3.gif" alt="Awesome Hearts" width="145" height="150" /></p>
 ---   
 
 <a name="global-international-associations"></a>
@@ -181,6 +196,8 @@ Quick tidbits of useful information.
   </tr>
 </table>
 
+<p align="center">
+  <img src="img/hearts3.gif" alt="Awesome Hearts" width="145" height="150" /></p>
 ---
 
 <a name="regional-associations"></a>
@@ -198,6 +215,8 @@ Quick tidbits of useful information.
   </tr>
 </table>
 
+<p align="center">
+  <img src="img/hearts3.gif" alt="Awesome Hearts" width="145" height="150" /></p>
 ---
   
 <a name="asia-pacific"></a>
@@ -214,6 +233,8 @@ Quick tidbits of useful information.
   </tr>
 </table>
 
+<p align="center">
+  <img src="img/hearts3.gif" alt="Awesome Hearts" width="145" height="150" /></p>
 ---
 
 <a name="europe-uk"></a>
@@ -232,6 +253,8 @@ Quick tidbits of useful information.
   </tr>
 </table>
 
+<p align="center">
+  <img src="img/hearts3.gif" alt="Awesome Hearts" width="145" height="150" /></p>
 ---
 
 <a name="north-america-latin-america"></a>
@@ -240,24 +263,19 @@ Quick tidbits of useful information.
     <td width="950" valign="top">
       <h2>📌 North America & Latin America</h2>
 <ul>
-  <li><a href="https://cefcys.fr">Cercle des Femmes de la Cybersécurité (CEFCYS)</a> - French organization advancing the presence and impact of women in information systems security across Europe.</li>
-  <li><a href="https://llhs.com">Ladies of London Hacking Society (LLHS)</a> - UK-based community providing hands-on technical workshops and skill development for women of all experience levels.</li>
-  <li><a href="https://seidea.org">SEIDEA – BME Women In Cybersecurity</a> - UK social enterprise closing the cybersecurity gender and ethnicity gap for Black and minority ethnic women through events and community projects.</li>
-  <li><a href="https://women4cyber.eu">Women4Cyber Foundation</a> - European nonprofit promoting female participation in cybersecurity through policy advocacy, training partnerships, an expert speaker registry, and employer matchmaking.</li>
-  <li><a href="https://womenssecuritysociety.co.uk">Women’s Security Society (WSS)</a> - UK-wide network connecting over 1,200 security professionals through networking, events, and career opportunities.</li>
+  <li><a href="https://ccofaz.org">Cybersecurity Council of Arizona</a> - Regional organization integrating underrepresented populations into Arizona's cybersecurity workforce through education and training.</li>
+  <li><a href="https://latinasincyber.com">Latinas in Cyber (LAIC)</a> - Wepa!!! Community cultivating support, mentorship, and career advancement for Latinas in cybersecurity.</li> 💃
+  <li><a href="https://linkedin.com">League of Women in Cybersecurity (LoWiCyS)</a> - Nonprofit focused on low-cost hands-on education, workforce entry/re-entry support, and mentoring.</li>
+  <li><a href="https://womcy.org">WOMCY (LATAM Women in Cybersecurity)</a> - Nonprofit across Latin America driving cybersecurity awareness, corporate talent development, mentoring, and youth education.</li>
+  <li><a href="https://womencybersecuritysociety.org">Women CyberSecurity Society (WCS2)</a> - Canadian organization working to advance and retain women in cybersecurity while strengthening national cyber resilience.</li>
+  <li><a href="https://wiskc.org">Women in Security – Kansas City (WiS-KC)</a> - Regional group offering peer mentoring, workshops, networking, and scholarships for women and young girls in the Kansas City area.</li>
 </ul>
 </td>
   </tr>
 </table>
 
-### ·  ·
-- [**Cybersecurity Council of Arizona**](https://ccofaz.org) - Regional organization integrating underrepresented populations into Arizona's cybersecurity workforce through education and training.
-- [**Latinas in Cyber (LAIC)**](https://latinasincyber.com) - Community cultivating support, mentorship, and career advancement for Latinas in cybersecurity.
-- [**League of Women in Cybersecurity (LoWiCyS)**](https://linkedin.com) - Nonprofit focused on low-cost hands-on education, workforce entry/re-entry support, and mentoring.
-- [**WOMCY (LATAM Women in Cybersecurity)**](https://womcy.org) - Nonprofit across Latin America driving cybersecurity awareness, corporate talent development, mentoring, and youth education.
-- [**Women CyberSecurity Society (WCS2)**](https://womencybersecuritysociety.org) - Canadian organization working to advance and retain women in cybersecurity while strengthening national cyber resilience.
-- [**Women in Security – Kansas City (WiS-KC)**](https://wiskc.org) - Regional group offering peer mentoring, workshops, networking, and scholarships for women and young girls in the Kansas City area.
-
+<p align="center">
+  <img src="img/hearts3.gif" alt="Awesome Hearts" width="145" height="150" /></p>
 ---
 
 <a name="youth-k-12-stem-programs"></a>
@@ -279,6 +297,8 @@ Quick tidbits of useful information.
   </tr>
 </table>
 
+<p align="center">
+  <img src="img/hearts3.gif" alt="Awesome Hearts" width="145" height="150" /></p>
 ---
 
 <a name="training-scholarships-accelerators"></a>
@@ -296,6 +316,8 @@ Quick tidbits of useful information.
   </tr>
 </table>
 
+<p align="center">
+  <img src="img/hearts3.gif" alt="Awesome Hearts" width="145" height="150" /></p>
 ---
 
 <a name="conferences-events"></a>
@@ -313,6 +335,8 @@ Quick tidbits of useful information.
   </tr>
 </table>
 
+<p align="center">
+  <img src="img/hearts3.gif" alt="Awesome Hearts" width="145" height="150" /></p>
 ---
 
 <a name="us-state-by-state-chapters"></a>
@@ -322,6 +346,8 @@ Quick tidbits of useful information.
       <h2>📌 US State-by-State Chapters & Clubs</h2>
       <p><em><b>Note:</b> Most national organizations (WiCyS, WSC, WISP, ISSA WIS, BlackGirlsHack, CyberPatriot, and Girl Scouts) maintain distributed chapters across all 50 states. Below are major regional hubs and active university student chapters.</em></p>
 
+<p align="center">
+  <img src="img/hearts3.gif" alt="Awesome Hearts" width="145" height="150" /></p>
 ---
 
 <h3>Alabama</h3>
@@ -335,6 +361,8 @@ Quick tidbits of useful information.
   </tr>
 </table>
 
+<p align="center">
+  <img src="img/hearts3.gif" alt="Awesome Hearts" width="145" height="150" /></p>
 ---
 
 <table>
@@ -351,6 +379,8 @@ Quick tidbits of useful information.
   </tr>
 </table>
 
+<p align="center">
+  <img src="img/hearts3.gif" alt="Awesome Hearts" width="145" height="150" /></p>
 ---
 
 <table>
@@ -371,6 +401,8 @@ Quick tidbits of useful information.
   </tr>
 </table>
 
+<p align="center">
+  <img src="img/hearts3.gif" alt="Awesome Hearts" width="145" height="150" /></p>
 ---
 
 <table>
@@ -388,6 +420,8 @@ Quick tidbits of useful information.
   </tr>
 </table>
 
+<p align="center">
+  <img src="img/hearts3.gif" alt="Awesome Hearts" width="145" height="150" /></p>
 ---
 
 <table>
@@ -400,12 +434,14 @@ Quick tidbits of useful information.
 <li><a href="https://www.wicys.org/wicys-florida-affiliate/">WiCyS South Florida</a></li>
 <li><a href="https://wicys.cs.fiu.edu/">Florida International University (FIU) WiCyS</a></li>
 <li><a href="https://hackucf.org/wicys">UCF Women in Cyber</a></li>
-<li><a href="https://www.cs.fsu.edu/academics/women-in-computer-science/">Florida State University (FSU) WiCyS</a></li>      
+<li><a href="https://www.cs.fsu.edu/academics/women-in-computer-science/">Florida State University (FSU) WiCyS</a></li> 
       </ul>
 </td>
   </tr>
 </table>
 
+<p align="center">
+  <img src="img/hearts3.gif" alt="Awesome Hearts" width="145" height="150" /></p>
 ---
 
 <table>
@@ -423,6 +459,8 @@ Quick tidbits of useful information.
   </tr>
 </table>
 
+<p align="center">
+  <img src="img/hearts3.gif" alt="Awesome Hearts" width="145" height="150" /></p>
 ---
 
 <table>
@@ -439,6 +477,8 @@ Quick tidbits of useful information.
   </tr>
 </table>
 
+<p align="center">
+  <img src="img/hearts3.gif" alt="Awesome Hearts" width="145" height="150" /></p>
 ---
 
 <table>
@@ -453,6 +493,8 @@ Quick tidbits of useful information.
   </tr>
 </table>
 
+<p align="center">
+  <img src="img/hearts3.gif" alt="Awesome Hearts" width="145" height="150" /></p>
 ---
 
 <table>
@@ -460,8 +502,7 @@ Quick tidbits of useful information.
     <td width="950" valign="top">
 <h3>Maryland & Washington, D.C. (DMV)</h3>
       <ul>
-        <li>WSC DMV-DC Metroong><a href="https://www.womentech.net/women-in-tech-new-york"> New York</a></li>
-<li><a href="https://womenscyberjutsu.org/events/event_list.asp?show=&group=180538&DGPCrSrt=&DGPCrPg=2"></a></li>
+        <li><a href="https://womenscyberjutsu.org/events/event_list.asp?show=&group=180538&DGPCrSrt=&DGPCrPg=2">WSC DMV-DC Metro</a></li>
 <li><a href="https://womenscyberjutsu.org/members/group.aspx?id=162010">WSC Baltimore</a></li>
 <li><a href="https://www.wicys.org/wicys-mid-atlantic-affiliate/">WiCyS Mid-Atlantic</a></li>
 <li><a href="https://www.wisporg.com/upcoming-events/wisp-world-birthday-tour-washington-dc">WISP DC</a></li>
@@ -472,6 +513,8 @@ Quick tidbits of useful information.
   </tr>
 </table>
 
+<p align="center">
+  <img src="img/hearts3.gif" alt="Awesome Hearts" width="145" height="150" /></p>
 ---
 
 <table>
@@ -488,6 +531,8 @@ Quick tidbits of useful information.
   </tr>
 </table>
 
+<p align="center">
+  <img src="img/hearts3.gif" alt="Awesome Hearts" width="145" height="150" /></p>
 ---
 
 <table>
@@ -502,6 +547,8 @@ Quick tidbits of useful information.
   </tr>
 </table>
 
+<p align="center">
+  <img src="img/hearts3.gif" alt="Awesome Hearts" width="145" height="150" /></p>
 ---
 
 <table>
@@ -517,6 +564,8 @@ Quick tidbits of useful information.
   </tr>
 </table>
 
+<p align="center">
+  <img src="img/hearts3.gif" alt="Awesome Hearts" width="145" height="150" /></p>
 ---
 
 <table>
@@ -530,6 +579,8 @@ Quick tidbits of useful information.
   </tr>
 </table>
 
+<p align="center">
+  <img src="img/hearts3.gif" alt="Awesome Hearts" width="145" height="150" /></p>
 ---
 
 <table>
@@ -543,6 +594,8 @@ Quick tidbits of useful information.
   </tr>
 </table>
 
+<p align="center">
+  <img src="img/hearts3.gif" alt="Awesome Hearts" width="145" height="150" /></p>
 ---
 
 <table>
@@ -561,6 +614,8 @@ Quick tidbits of useful information.
   </tr>
 </table>
 
+<p align="center">
+  <img src="img/hearts3.gif" alt="Awesome Hearts" width="145" height="150" /></p>
 ---
 
 <table>
@@ -575,6 +630,8 @@ Quick tidbits of useful information.
   </tr>
 </table>
 
+<p align="center">
+  <img src="img/hearts3.gif" alt="Awesome Hearts" width="145" height="150" /></p>
 ---
 
 <table>
@@ -593,6 +650,8 @@ Quick tidbits of useful information.
   </tr>
 </table>
 
+<p align="center">
+  <img src="img/hearts3.gif" alt="Awesome Hearts" width="145" height="150" /></p>
 ---
 
 <table>
@@ -607,6 +666,8 @@ Quick tidbits of useful information.
   </tr>
 </table>
 
+<p align="center">
+  <img src="img/hearts3.gif" alt="Awesome Hearts" width="145" height="150" /></p>
 ---
 
 <table>
@@ -622,6 +683,8 @@ Quick tidbits of useful information.
   </tr>
 </table>
 
+<p align="center">
+  <img src="img/hearts3.gif" alt="Awesome Hearts" width="145" height="150" /></p>
 ---
 
 <table>
@@ -639,6 +702,8 @@ Quick tidbits of useful information.
   </tr>
 </table>
 
+<p align="center">
+  <img src="img/hearts3.gif" alt="Awesome Hearts" width="145" height="150" /></p>
 ---
 
 <table>
@@ -653,6 +718,8 @@ Quick tidbits of useful information.
   </tr>
 </table>
 
+<p align="center">
+  <img src="img/hearts3.gif" alt="Awesome Hearts" width="145" height="150" /></p>
 ---
 
 <table>
@@ -669,6 +736,8 @@ Quick tidbits of useful information.
   </tr>
 </table>
 
+<p align="center">
+  <img src="img/hearts3.gif" alt="Awesome Hearts" width="145" height="150" /></p>
 ---
 
 <table>
@@ -692,6 +761,8 @@ Quick tidbits of useful information.
   </tr>
 </table>
 
+<p align="center">
+  <img src="img/hearts3.gif" alt="Awesome Hearts" width="145" height="150" /></p>
 ---
 
 <table>
@@ -710,6 +781,8 @@ Quick tidbits of useful information.
   </tr>
 </table>
 
+<p align="center">
+  <img src="img/hearts3.gif" alt="Awesome Hearts" width="145" height="150" /></p>
 ---
 
 <table>
@@ -726,6 +799,8 @@ Quick tidbits of useful information.
   </tr>
 </table>
 
+<p align="center">
+  <img src="img/hearts3.gif" alt="Awesome Hearts" width="145" height="150" /></p>
 ---
 
 ## · Recommended Reading ·
@@ -1313,9 +1388,6 @@ Quick tidbits of useful information.
 ## · Contributing ·
 Contributions are welcome! Please read the contribution guidelines before submitting a pull request to add a new organization, chapter, conference, or youth program.
 
-Dillinger supports extended markdown syntax including footnotes[^1] and definition lists.
-
-[^1]: Footnotes appear at the bottom of the rendered preview.
 
 
 
@@ -1326,3 +1398,5 @@ Dillinger supports extended markdown syntax including footnotes[^1] and definiti
 
 
 [⬆️ Back to Top ⬆️](#readme-top)
+<p align="center">𝕤𝟘𝟠🩷𝕒𝟘𝟚 𝕓𝟙𝟘💙𝕛𝟚𝟝 𝕜𝟘𝟠💚𝕕𝟙𝟜 𝟚𝟘𝟚𝟟</p>
+<p align="center">𝖒𝖆𝖉𝖊 𝖜𝖎𝖙𝖍🩷𝖇𝖞 𝖒𝖎𝖓𝖉𝖍𝖆𝖈𝖐𝖉𝖎𝖛𝖆💙𝖌𝖚𝖙𝖙𝖊𝖗 𝖕𝖗𝖎𝖓𝖈𝖊𝖘𝖘 𝖔𝖋 𝖈𝖞𝖇𝖊𝖗💚𝖍𝖆𝖈𝖐𝖍𝖊𝖗𝖜𝖆𝖞</p>
