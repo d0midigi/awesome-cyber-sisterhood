@@ -1367,4 +1367,4 @@ An awesome curated directory of global associations, regional communities, U.S. 
 - [100 Women in 100 Days (Inteligenca)](https://lpages.co) - Workforce development accelerator combining fast-track technical training with mentorship for women pivoting into cybersecurity.
 - [Code Like a Girl](https://codelikeagirl.com) - Social enterprise equipping girls and women with technical coding skills and career support.
 
-[![Back to Top](https://shields.io↑-ff69b4?style=for-the-badge)](#readme-top)
+[⬆️ Back to Top](#acs-contents)
