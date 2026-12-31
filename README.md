@@ -300,9 +300,9 @@ Quick tidbits of useful information.
 
 <h3>Alabama</h3>
 <ul>
-<li><a href="https://www.wicys.org/wicys-central-alabama-affiliate/"></a>WiCyS Central Alabama</li>
-<li><a href="https://www.wicys.org/wicys-northern-alabama-affiliate/"></a>WiCyS Northern Alabama (Huntsville)</li>
-<li><a href="https://www.wicys.org/project/the-university-of-alabama-in-huntsville/"></a>University of Alabama in Huntsville (UAH) WiCyS</li>
+<li><a href="https://www.wicys.org/wicys-central-alabama-affiliate/">WiCyS Central Alabama</a></li>
+<li><a href="https://www.wicys.org/wicys-northern-alabama-affiliate/">WiCyS Northern Alabama (Huntsville)</a></li>
+<li><a href="https://www.wicys.org/project/the-university-of-alabama-in-huntsville/">University of Alabama in Huntsville (UAH) WiCyS</a></li>
       </ul>      <a href="https://example.com"><b>Learn More →</b><
   </ul>
 </td>
@@ -316,10 +316,10 @@ Quick tidbits of useful information.
     <td width="950" valign="top">
 <h3>Arizona</h3>
       <ul>
-<li><a href="https://www.wicys.org/wicys-phoenix-az/"></a>WiCyS Phoenix</li>
-<li><a href="https://www.linkedin.com/company/ccofaz"></a>Cybersecurity Council of Arizona</li>
-<li><a href="https://wicysuarizona.com/"></a>University of Arizona WiCyS</li>
-<li><a href="https://infosci.arizona.edu/wicys"></a>Arizona State University (ASU) WiCyS</li>
+<li><a href="https://www.wicys.org/wicys-phoenix-az/">WiCyS Phoenix</a></li>
+<li><a href="https://www.linkedin.com/company/ccofaz">Cybersecurity Council of Arizona</a></li>
+<li><a href="https://wicysuarizona.com/">University of Arizona WiCyS</a></li>
+<li><a href="https://infosci.arizona.edu/wicys">Arizona State University (ASU) WiCyS</a></li>
   </ul>
 </td>
   </tr>
@@ -332,34 +332,14 @@ Quick tidbits of useful information.
     <td width="950" valign="top">
 <h3>California</h3>
       <ul>
-<li><a href="https://www.wicys.org/wicys-los-angeles/"></a>WiCyS Los Angeles</li>
-<li><a href="https://www.wicys.org/wicys-silicon-valley/"></a>WiCyS Silicon Valley</li>
-<li><a href="https://wicyssandiego.org/"></a>WiCyS San Diego</li>
-<li><a href="https://www.instagram.com/wispsfbayarea/"></a>WISP Bay Area & LA</li>
-<li><a href="https://www.csusb.edu/cybersecurity/student-resources/student-clubs/women-cybersecurity-wicys"></a>California State University San Bernardino (CSUSB) WiCyS</li>
-<li><a href="https://sites.uci.edu/wicys/"></a>UC Irvine WiCyS</li>
-<li><a href="https://www.ischool.berkeley.edu/events/2025/women-tech-panel"></a>UC Berkeley Women in Tech/Security</li>
-<li><a href="https://www.calpolyswift.org/"></a>Cal Poly Pomona SWIFT</li>
-      </ul>
-</td>
-  </tr>
-</table>
-
----
-
-<table>
-  <tr>
-    <td width="950" valign="top">
-<h3>Colorado</h3>
-      <ul>
-<li><a href="https://www.wicys.org/wicys-los-angeles/"></a>WiCyS Los Angeles</li>
-<li><a href="https://www.wicys.org/wicys-silicon-valley/"></a>WiCyS Silicon Valley</li>
-<li><a href="https://wicyssandiego.org/"></a>WiCyS San Diego</li>
-<li><a href="https://www.instagram.com/wispsfbayarea/"></a>WISP Bay Area & LA</li>
-<li><a href="https://www.csusb.edu/cybersecurity/student-resources/student-clubs/women-cybersecurity-wicys"></a>California State University San Bernardino (CSUSB) WiCyS</li>
-<li><a href="https://sites.uci.edu/wicys/"></a>UC Irvine WiCyS</li>
-<li><a href="https://www.ischool.berkeley.edu/events/2025/women-tech-panel"></a>UC Berkeley Women in Tech/Security</li>
-<li><a href="https://www.calpolyswift.org/"></a>Cal Poly Pomona SWIFT</li>
+<li><a href="https://www.wicys.org/wicys-los-angeles/">WiCyS Los Angeles</a></li>
+<li><a href="https://www.wicys.org/wicys-silicon-valley/">WiCyS Silicon Valley</a></li>
+<li><a href="https://wicyssandiego.org/">WiCyS San Diego</a></li>
+<li><a href="https://www.instagram.com/wispsfbayarea/">WISP Bay Area & LA</a></li>
+<li><a href="https://www.csusb.edu/cybersecurity/student-resources/student-clubs/women-cybersecurity-wicys">California State University San Bernardino (CSUSB) WiCyS</a></li>
+<li><a href="https://sites.uci.edu/wicys/">UC Irvine WiCyS</a></li>
+<li><a href="https://www.ischool.berkeley.edu/events/2025/women-tech-panel">UC Berkeley Women in Tech/Security</a></li>
+<li><a href="https://www.calpolyswift.org/">Cal Poly Pomona SWIFT</a></li>
      </ul>
 </td>
   </tr>
@@ -372,11 +352,11 @@ Quick tidbits of useful information.
     <td width="950" valign="top">
 <h3>Colorado</h3>
       <ul>
-<li><a href="https://www.wicysco.org/"></a>WiCyS Colorado</li>
-<li><a href="https://www.denverissa.org/"></a>ISSA Denver Women in Security</li>
-<li><a href="https://mlc.uccs.edu/organization/wicys"></a>University of Colorado-Colorado Springs (UCCS) WiCyS</li>
-<li><a href="https://www.regis.edu/academics/colleges-and-schools/anderson/cofr-cias"></a>Regis University WiCyS</li>
-<li><a href="https://www.ncsc.gov.uk/cyber-skills"></a>National Cybersecurity Center (NCC) Girls Camps</li>
+<li><a href="https://www.wicysco.org/">WiCyS Colorado</a></li>
+<li><a href="https://www.denverissa.org/">ISSA Denver Women in Security</a></li>
+<li><a href="https://mlc.uccs.edu/organization/wicys">University of Colorado-Colorado Springs (UCCS) WiCyS</a></li>
+<li><a href="https://www.regis.edu/academics/colleges-and-schools/anderson/cofr-cias">Regis University WiCyS</a></li>
+<li><a href="https://www.ncsc.gov.uk/cyber-skills">National Cybersecurity Center (NCC) Girls Camps</a></li>
      </ul>
 </td>
   </tr>
@@ -389,12 +369,12 @@ Quick tidbits of useful information.
     <td width="950" valign="top">
 <h3>Florida</h3>
       <ul>
-<li><a href="https://womenscyberjutsu.org/members/group.aspx?id=213164"></a>WSC Jacksonville</li>
-<li><a href="https://bullsconnect.usf.edu/wicys/"></a>WiCyS Tampa Bay</li>
-<li><a href="https://www.wicys.org/wicys-florida-affiliate/"></a>WiCyS South Florida</li>
-<li><a href="https://wicys.cs.fiu.edu/"></a>Florida International University (FIU) WiCyS</li>
-<li><a href="https://hackucf.org/wicys"></a>UCF Women in Cyber</li>
-<li><a href="https://www.cs.fsu.edu/academics/women-in-computer-science/"></a>Florida State University (FSU) WiCyS</li>      
+<li><a href="https://womenscyberjutsu.org/members/group.aspx?id=213164">WSC Jacksonville</a></li>
+<li><a href="https://bullsconnect.usf.edu/wicys/">WiCyS Tampa Bay</a></li>
+<li><a href="https://www.wicys.org/wicys-florida-affiliate/">WiCyS South Florida</a></li>
+<li><a href="https://wicys.cs.fiu.edu/">Florida International University (FIU) WiCyS</a></li>
+<li><a href="https://hackucf.org/wicys">UCF Women in Cyber</a></li>
+<li><a href="https://www.cs.fsu.edu/academics/women-in-computer-science/">Florida State University (FSU) WiCyS</a></li>      
       </ul>
 </td>
   </tr>
@@ -407,11 +387,11 @@ Quick tidbits of useful information.
     <td width="950" valign="top">
 <h3>Georgia</h3>
       <ul>
-<li><a href="https://x.com/wsc_atlanta"></a>WSC Atlanta</li>
-<li><a href="https://www.wicys.org/wicys-georgia-affiliate/"></a>WiCyS Georgia</li>
-<li><a href="https://www.blackgirlshack.org/"></a>BlackGirlsHack Atlanta</li>
-<li><a href="https://gatech.campuslabs.com/engage/organization/wicys"></a>Georgia Tech WiCyS</li>
-<li><a href="https://www.wicys.org/project/kennesaw-state-university/"></a>Kennesaw State University WiCyS</li>
+<li><a href="https://x.com/wsc_atlanta">WSC Atlanta</a></li>
+<li><a href="https://www.wicys.org/wicys-georgia-affiliate/">WiCyS Georgia</a></li>
+<li><a href="https://www.blackgirlshack.org/">BlackGirlsHack Atlanta</a></li>
+<li><a href="https://gatech.campuslabs.com/engage/organization/wicys">Georgia Tech WiCyS</a></li>
+<li><a href="https://www.wicys.org/project/kennesaw-state-university/">Kennesaw State University WiCyS</a></li>
       </ul>
 </td>
   </tr>
@@ -424,10 +404,10 @@ Quick tidbits of useful information.
     <td width="950" valign="top">
 <h3>Illinois</h3>
       <ul>
-<li><a href="https://www.wicys.org/wicys-chicago-affiliate/"></a>WSC Chicago</li>
-<li><a href="https://www.instagram.com/wicys.depaul/"></a>WiCyS Chicago</li>
-<li><a href="https://www.wicys.org/project/depaul-university/"></a>DePaul University WiCyS</li>
-<li><a href="https://wcs.illinois.edu/"></a>UIUC Women in Computer Science/Security</li>
+<li><a href="https://www.wicys.org/wicys-chicago-affiliate/">WSC Chicago</a></li>
+<li><a href="https://www.instagram.com/wicys.depaul/">WiCyS Chicago</a></li>
+<li><a href="https://www.wicys.org/project/depaul-university/">DePaul University WiCyS</a></li>
+<li><a href="https://wcs.illinois.edu/">UIUC Women in Computer Science/Security</a></li>
       </ul>
 </td>
   </tr>
@@ -440,8 +420,8 @@ Quick tidbits of useful information.
     <td width="950" valign="top">
 <h3>Indiana</h3>
       <ul>
-<li><a href="https://beinvolved.indiana.edu/organization/wicys"></a>Indiana University Bloomington WiCyS</li>
-<li><a href="https://www.wicys.org/project/indiana-university-bloomington/"></a>Purdue University Women in Cyber</li>
+<li><a href="https://beinvolved.indiana.edu/organization/wicys">Indiana University Bloomington WiCyS</a></li>
+<li><a href="https://www.wicys.org/project/indiana-university-bloomington/">Purdue University Women in Cyber</a></li>
       </ul>
 </td>
   </tr>
@@ -454,12 +434,13 @@ Quick tidbits of useful information.
     <td width="950" valign="top">
 <h3>Maryland & Washington, D.C. (DMV)</h3>
       <ul>
-<li><a href="https://womenscyberjutsu.org/events/event_list.asp?show=&group=180538&DGPCrSrt=&DGPCrPg=2"></a>WSC DMV-DC Metro</li>
-<li><a href="https://womenscyberjutsu.org/members/group.aspx?id=162010"></a>WSC Baltimore</li>
-<li><a href="https://www.wicys.org/wicys-mid-atlantic-affiliate/"></a>WiCyS Mid-Atlantic</li>
-<li><a href="https://www.wisporg.com/upcoming-events/wisp-world-birthday-tour-washington-dc"></a>WISP DC</li>
-<li><a href="https://www.wicys.org/project/prince-georges-community-college/"></a>Prince George's Community College WiCyS</li>
-<li><a href="https://www.wicys.org/project/university-of-maryland-college-park/"></a>University of Maryland (UMBC / College Park) WiCyS</li>
+        <li>WSC DMV-DC Metroong><a href="https://www.womentech.net/women-in-tech-new-york"> New York</a></li>
+<li><a href="https://womenscyberjutsu.org/events/event_list.asp?show=&group=180538&DGPCrSrt=&DGPCrPg=2"></a></li>
+<li><a href="https://womenscyberjutsu.org/members/group.aspx?id=162010">WSC Baltimore</a></li>
+<li><a href="https://www.wicys.org/wicys-mid-atlantic-affiliate/">WiCyS Mid-Atlantic</a></li>
+<li><a href="https://www.wisporg.com/upcoming-events/wisp-world-birthday-tour-washington-dc">WISP DC</a></li>
+<li><a href="https://www.wicys.org/project/prince-georges-community-college/">Prince George's Community College WiCyS</a></li>
+<li><a href="https://www.wicys.org/project/university-of-maryland-college-park/">University of Maryland (UMBC / College Park) WiCyS</a></li>
 </ul>
 </td>
   </tr>
@@ -472,10 +453,10 @@ Quick tidbits of useful information.
     <td width="950" valign="top">
 <h3>Massachusetts</h3>
       <ul>
-<li><a href="https://www.wicys.org/wicys-massachusetts-affiliate/"></a>WiCyS New England</li>
-<li><a href="https://www.instagram.com/nuwicys/"></a>Northeastern University WiCyS</li>
-<li><a href="https://www.bu.edu/spark/students/ignite/"></a>Boston University WiCyS</li>
-<li><a href="https://womenineecs.mit.edu/index.html"></a>MIT Women in EECS</li>
+<li><a href="https://www.wicys.org/wicys-massachusetts-affiliate/">WiCyS New England</a></li>
+<li><a href="https://www.instagram.com/nuwicys/">Northeastern University WiCyS</a></li>
+<li><a href="https://www.bu.edu/spark/students/ignite/">Boston University WiCyS</a></li>
+<li><a href="https://womenineecs.mit.edu/index.html">MIT Women in EECS</a></li>
 </ul>
 </td>
   </tr>
@@ -488,8 +469,8 @@ Quick tidbits of useful information.
     <td width="950" valign="top">
 <h3>Michigan</h3>
       <ul>
-<li><a href="https://www.wicys.org/wicys-michigan-affiliate/"></a>Central Michigan University WiCyS</li>
-<li><a href="https://girlsencoded.eecs.umich.edu/"></a>University of Michigan Women in Computing/Security</li>
+<li><a href="https://www.wicys.org/wicys-michigan-affiliate/">Central Michigan University WiCyS</a></li>
+<li><a href="https://girlsencoded.eecs.umich.edu/">University of Michigan Women in Computing/Security</a></li>
 </ul>
 </td>
   </tr>
@@ -502,9 +483,9 @@ Quick tidbits of useful information.
     <td width="950" valign="top">
 <h3>Minnesota</h3>
       <ul>
-<li><a href="https://mnwicys.org/"></a>WiCyS Minnesota (Twin Cities)</li>
-<li><a href="https://www.instagram.com/umnwicys/"></a>University of Minnesota WiCyS</li>
-<li><a href="https://www.wicys.org/project/metropolitan-state-university-of-denver/"></a>Metropolitan State University WiCyS</li>
+<li><a href="https://mnwicys.org/">WiCyS Minnesota (Twin Cities)</a></li>
+<li><a href="https://www.instagram.com/umnwicys/">University of Minnesota WiCyS</a></li>
+<li><a href="https://www.wicys.org/project/metropolitan-state-university-of-denver/">Metropolitan State University WiCyS</a></li>
       </ul>
 </td>
   </tr>
@@ -517,7 +498,7 @@ Quick tidbits of useful information.
     <td width="950" valign="top">
 <h3>Missouri / Kansas</h3>
       <ul>
-<li><a href="https://www.wiskc.org/"></a>Women in Security – Kansas City (WiS-KC)</li>
+<li><a href="https://www.wiskc.org/">Women in Security – Kansas City (WiS-KC)</a></li>
       </ul>
 </td>
   </tr>
@@ -530,7 +511,7 @@ Quick tidbits of useful information.
     <td width="950" valign="top">
 <h3>Nebraska</h3>
       <ul>
-<li><a href="https://www.meetup.com/omaha-women-in-cyber/"></a>WSC & WiCyS Omaha, Nebraska</li>
+<li><a href="https://www.meetup.com/omaha-women-in-cyber/">WSC & WiCyS Omaha, Nebraska</a></li>
       </ul>
 </td>
   </tr>
@@ -543,12 +524,12 @@ Quick tidbits of useful information.
     <td width="950" valign="top">
 <h3>Nevada</h3>
       <ul>
-<li><a href="https://womenscyberjutsu.org/members/group.aspx?id=212982"></a>WSC Las Vegas</li>
-<li><a href="https://womenscyberjutsu.org/members/group.aspx?id=212982"></a>WiCyS Las Vegas</li>
-<li><a href="https://womenscyberjutsu.org/members/group.aspx?id=212982"></a>WSC Las Vegas</li>
-<li><a href="https://involvementcenter.unlv.edu/organization/wicys"></a>WSC Las Vegas</li>
-<li><a href="https://www.dianainitiative.org/"></a>The Diana Initiative</li>
-<li><a href="https://squadcon.me/"></a>SquadCon</li>
+<li><a href="https://womenscyberjutsu.org/members/group.aspx?id=212982">WSC Las Vegas</a></li>
+<li><a href="https://womenscyberjutsu.org/members/group.aspx?id=212982">WiCyS Las Vegas</a></li>
+<li><a href="https://womenscyberjutsu.org/members/group.aspx?id=212982">WSC Las Vegas</a></li>
+<li><a href="https://involvementcenter.unlv.edu/organization/wicys">WSC Las Vegas</a></li>
+<li><a href="https://www.dianainitiative.org/">The Diana Initiative</a></li>
+<li><a href="https://squadcon.me/">SquadCon</a></li>
 </ul>
 </td>
   </tr>
@@ -561,8 +542,8 @@ Quick tidbits of useful information.
     <td width="950" valign="top">
 <h3>New Jersey</h3>
       <ul>
-<li><a href="https://www.rider.edu/admissions/partnerships/benefits/women-in-cybersecurity"></a>Rider University WiCyS</li>
-<li><a href="https://wicsnjit.com/"></a>New Jersey Institute of Technology (NJIT) WiCyS</li>
+<li><a href="https://www.rider.edu/admissions/partnerships/benefits/women-in-cybersecurity">Rider University WiCyS</a></li>
+<li><a href="https://wicsnjit.com/">New Jersey Institute of Technology (NJIT) WiCyS</a></li>
 </ul>
 </td>
   </tr>
@@ -575,12 +556,12 @@ Quick tidbits of useful information.
     <td width="950" valign="top">
 <h3>New York</h3>
       <ul>
-<li><a href="https://womenscyberjutsu.org"></a>WSC NYC Chapter</li>
-<li><a href="https://wicys.org"></a>WiCyS NY Metro Official Directory Page</li>
-<li><a href="https://pace.edu"></a>Pace University WiCyS</li>
-<li><a href="https://nyu.edu"></a>NYU Women in Cybersecurity</li>
-<li><a href="https://linkedin.com"></a>WiCyS NYU Student Chapter</li>
-<li><a href="https://wicys.org"></a>Fordham University WiCyS</li>
+<li><a href="https://womenscyberjutsu.org">WSC NYC Chapter</a></li>
+<li><a href="https://wicys.org">WiCyS NY Metro Official Directory Page</a></li>
+<li><a href="https://pace.edu">Pace University WiCyS</a></li>
+<li><a href="https://nyu.edu">NYU Women in Cybersecurity</a></li>
+<li><a href="https://linkedin.com">WiCyS NYU Student Chapter</a></li>
+<li><a href="https://wicys.org">Fordham University WiCyS</a></li>
       </ul>
 </td>
   </tr>
@@ -593,8 +574,8 @@ Quick tidbits of useful information.
     <td width="950" valign="top">
 <h3>North Carolina</h3>
       <ul>
-<li><a href="https://womenscyberjutsu.org/members/group.aspx?id=157071"></a>WSC East Carolina (Fayetteville/Raleigh/Jacksonville)</li>
-<li><a href="https://ncwicys.org"></a>WiCyS North Carolina</li>
+<li><a href="https://womenscyberjutsu.org/members/group.aspx?id=157071">WSC East Carolina (Fayetteville/Raleigh/Jacksonville)</a></li>
+<li><a href="https://ncwicys.org">WiCyS North Carolina</a></li>
       </ul>
 </td>
   </tr>
@@ -607,9 +588,9 @@ Quick tidbits of useful information.
     <td width="950" valign="top">
 <h3>Ohio</h3>
       <ul>
-<li><a href="https://www.wicys.org/wicys-northeast-ohio-affiliate/"></a>WiCyS Ohio</li>
-<li><a href="https://org.osu.edu/womenincyber/"></a>Ohio State University (OSU) WiCyS</li>
-<li><a href="https://www.wicys.org/project/university-of-cincinnati/"></a>University of Cincinnati WiCyS</li>
+<li><a href="https://www.wicys.org/wicys-northeast-ohio-affiliate/">WiCyS Ohio</a></li>
+<li><a href="https://org.osu.edu/womenincyber/">Ohio State University (OSU) WiCyS</a></li>
+<li><a href="https://www.wicys.org/project/university-of-cincinnati/">University of Cincinnati WiCyS</a></li>
       </ul>
 </td>
   </tr>
@@ -622,11 +603,11 @@ Quick tidbits of useful information.
     <td width="950" valign="top">
 <h3>Pennsylvania</h3>
       <ul>
-<li><a href="https://www.wicys.org/wicys-delaware-valley-affiliate/"></a>WiCyS Delaware Valley (Philadelphia)</li>
-<li><a href="https://www.wicys.org/wicys-pittsburgh-affiliate/"></a>Pittsburgh WiCyS</li>
-<li><a href="https://wicys.org"></a>Arcadia University WiCyS</li>
-<li><a href="https://cmu.edu"></a>Carnegie Mellon Women@SCS</li>
-<li><a href="https://psu.edu"></a>WiCyS at Penn State University Park</li>
+<li><a href="https://www.wicys.org/wicys-delaware-valley-affiliate/">WiCyS Delaware Valley (Philadelphia)</a></li>
+<li><a href="https://www.wicys.org/wicys-pittsburgh-affiliate/">Pittsburgh WiCyS</a></li>
+<li><a href="https://wicys.org">Arcadia University WiCyS</a></li>
+<li><a href="https://cmu.edu">Carnegie Mellon Women@SCS</a></li>
+<li><a href="https://psu.edu">WiCyS at Penn State University Park</a></li>
       </ul>
 </td>
   </tr>
@@ -639,8 +620,8 @@ Quick tidbits of useful information.
     <td width="950" valign="top">
 <h3>South Dakota</h3>
       <ul>
-<li><a href="https://cybher.org"></a>CybHER (Dakota State University, Madison)</li>
-<li><a href="https://dsu.edu"></a>DSU CybHER Security Institute</li>
+<li><a href="https://cybher.org">CybHER (Dakota State University, Madison)</a></li>
+<li><a href="https://dsu.edu">DSU CybHER Security Institute</a></li>
       </ul>
 </td>
   </tr>
@@ -653,10 +634,10 @@ Quick tidbits of useful information.
     <td width="950" valign="top">
 <h3>Tennessee</h3>
       <ul>
-<li><a href="https://wicys.org"></a>WiCyS Global Headquarters (Cookeville)</li>
-<li><a href="https://wicystennessee.org"></a>WiCyS Middle Tennessee</li>
-<li><a href="https://tntech.edu"></a>Tennessee Tech University WiCyS–TTU CEROC Security Workforce Development</li>
-<li><a href="https://tntech.edu"></a>TTU Cyber Student Orgs</li>
+<li><a href="https://wicys.org">WiCyS Global Headquarters (Cookeville)</a></li>
+<li><a href="https://wicystennessee.org">WiCyS Middle Tennessee</a></li>
+<li><a href="https://tntech.edu">Tennessee Tech University WiCyS–TTU CEROC Security Workforce Development</a></li>
+<li><a href="https://tntech.edu">TTU Cyber Student Orgs</a></li>
       </ul>
 </td>
   </tr>
@@ -669,17 +650,17 @@ Quick tidbits of useful information.
     <td width="950" valign="top">
 <h3>Texas</h3>
       <ul>
-<li><a href="https://womenscyberjutsu.org"></a>WSC Dallas Chapter</li>
-<li><a href="https://womenscyberjutsu.org"></a>WSC Alamo (San Antonio)–Women's Society of Cyberjutsu Groups</li>
-<li><a href="https://womenscyberjutsu.org"></a>WSC Houston–Women's Society of Cyberjutsu Groups</li>
-<li><a href="https://www.wicys.org/wicys-austin-affiliate/"></a>WiCyS Austin Affiliate Site</li>
-<li><a href="https://wicys.org"></a>WiCyS Official Directory Page</li>
-<li><a href="https://www.wicys.org/wicys-dallas-fort-worth-affiliate/"></a>WiCyS DFW</li>
-<li><a href="https://www.wicys.org/wicys-austin-affiliate/"></a>WiCyS Austin Affiliate Site</li>
-<li><a href="https://www.wicys.org/wicys-houston-affiliate/"></a>WiCyS Houston</li>
-<li><a href="https://campuslabs.com"></a>UTSA WiCyS–RowdyLink Organization Page</li>
-<li><a href="https://getinvolved.tamu.edu/org/wicys"></a>Texas A&M WiCyS–TAMU Get Involved Organization Page</li>
-<li><a href="https://jonssonstuco.utdallas.edu/organization-directory/women-in-cybersecurity/"></a>UT Dallas WiCyS</li>
+<li><a href="https://womenscyberjutsu.org">WSC Dallas Chapter</a></li>
+<li><a href="https://womenscyberjutsu.org">WSC Alamo (San Antonio)–Women's Society of Cyberjutsu Groups</a></li>
+<li><a href="https://womenscyberjutsu.org">WSC Houston–Women's Society of Cyberjutsu Groups</a></li>
+<li><a href="https://www.wicys.org/wicys-austin-affiliate/">WiCyS Austin Affiliate Site</a></li>
+<li><a href="https://wicys.org">WiCyS Official Directory Page</a></li>
+<li><a href="https://www.wicys.org/wicys-dallas-fort-worth-affiliate/">WiCyS DFW</a></li>
+<li><a href="https://www.wicys.org/wicys-austin-affiliate/">WiCyS Austin Affiliate Site</a></li>
+<li><a href="https://www.wicys.org/wicys-houston-affiliate/">WiCyS Houston</a></li>
+<li><a href="https://campuslabs.com">UTSA WiCyS–RowdyLink Organization Page</a></li>
+<li><a href="https://getinvolved.tamu.edu/org/wicys">Texas A&M WiCyS–TAMU Get Involved Organization Page</a></li>
+<li><a href="https://jonssonstuco.utdallas.edu/organization-directory/women-in-cybersecurity/">UT Dallas WiCyS</a></li>
       </ul>
 </td>
   </tr>
@@ -692,12 +673,12 @@ Quick tidbits of useful information.
     <td width="950" valign="top">
 <h3>Virginia</h3>
       <ul>
-<li><a href="https://womenscyberjutsu.org"></a>SC Northern Virginia–Women's Society of Cyberjutsu (HQ / NoVA)</li>
-<li><a href="https://wicys.org"></a>WiCyS Virginia</li>
-<li><a href="http://issa-nova.org"></a>ISSA Northern Virginia WIS (ISSA-NOVA) Women in Security</li>
-<li><a href="https://www.wicys.org/"></a>Virginia Tech WiCyS</li>
-<li><a href="https://gmu.edu"></a>George Mason University WiCyS (GMU Mason360 Organization Page)</li>
-<li><a href="https://wicys.org"></a>James Madison University WiCyS</li>
+<li><a href="https://womenscyberjutsu.org">SC Northern Virginia–Women's Society of Cyberjutsu (HQ / NoVA)</a></li>
+<li><a href="https://wicys.org">WiCyS Virginia</a></li>
+<li><a href="http://issa-nova.org">ISSA Northern Virginia WIS (ISSA-NOVA) Women in Security</a></li>
+<li><a href="https://www.wicys.org/">Virginia Tech WiCyS</a></li>
+<li><a href="https://gmu.edu">George Mason University WiCyS (GMU Mason360 Organization Page)</a></li>
+<li><a href="https://wicys.org">James Madison University WiCyS</a></li>
       </ul>
 </td>
   </tr>
@@ -710,10 +691,10 @@ Quick tidbits of useful information.
     <td width="950" valign="top">
 <h3>Washington</h3>
       <ul>
-<li><a href="https://www.wicys.org/wicys-western-washington/"></a>WiCyS Pacific Northwest (Seattle/Bellevue)</li>
-<li><a href="https://www.wisporg.com/local-group-seattle"></a>WISP Seattle</li>
-<li><a href="https://www.instagram.com/wicys.uw/"></a>University of Washington WiCyS</li>
-<li><a href="https://cs.wwu.edu/department-clubs"></a>Western Washington University WiCyS</li>
+<li><a href="https://www.wicys.org/wicys-western-washington/">WiCyS Pacific Northwest (Seattle/Bellevue)</a></li>
+<li><a href="https://www.wisporg.com/local-group-seattle">WISP Seattle</a></li>
+<li><a href="https://www.instagram.com/wicys.uw/">University of Washington WiCyS</a></li>
+<li><a href="https://cs.wwu.edu/department-clubs">Western Washington University WiCyS</a></li>
       </ul>
 </td>
   </tr>
