@@ -87,18 +87,26 @@ Quick tidbits of useful information.
 ---
 
 <details>
-<summary><strong>💬 Some Advice From One Female Security Professional to Another</strong></summary>
+<summary><strong>🩷 Some Advice From One Female Security Professional to Another 💜</strong></summary>
 
-> Starting out in cybersecurity and infosec is scary - especially if you're quiet, cautious, or worried about getting something wrong in front of people who act like they know everything. It is completely natural to feel intimidated, hesitant, or unsure about stepping into this field, so first, take a deep breath: **you belong here**.
+> Starting out in cybersecurity and infosec is intimidating - especially if you're quiet, cautious, or worried about making a mistake in front of people who act like they know everything. Feeling hesitant or unsure when stepping into this field is completely normal. So first, take a deep breath: you belong here. ❤️‍🔥 We all had to start somewhere.
 >
-> That said, after two decades in the trenches, I'm going to give you the honest version from one security professional to another because I want you to thrive, not get blindsided. Cybersecurity isn't always warm and fuzzy - and **there's no crying in cybersecurity!**
+> That said, after two decades in the trenches, I'm going to give you the honest truth that I hope you carry with you and pass-on to those who come after you - from one security professional to another - not to scare you off, but so you thrive instead of getting blindsided. Cybersecurity isn't always warm and fuzzy. It's a cut-throat industry, and to borrow a line from Tom Hanks (with a slight twist): *there's no crying in cybersecurity.*
 >
-> You will walk into rooms where you're the only woman - like showing up to a huge two-week SANS conference, opening the door to the Enterprise Defender classroom, having every sing head turn to stare at you, and watching the instructor ask if you're sure you're in the right room (yes, that actually has happened to me - more than once). You'll deal with strong personalities, egos that flare up when systems break or get challenged, guys who push back hard just to test your backbone, and moments that genuinely rattle your nerves.
+> You are going to walk into rooms where you're the only woman. Picture showing up to a massive two-week SANS conference, opening the door to the Enterprise Defender classroom, having every single head turn to stare, and watching the instructor ask if you're sure you're in the right room. (Yes, that has actually happened to me - more than once). You'll find yourself dealing with strong personalities, not-so strong ones, and egos that flare up when systems break or get challenged, men who push back hard just to test your backbone, and moments that genuinely rattle your nerves.
 >
-> Let it roll off your back. You don't need to be loud to be formidable, but you do need armor (a.k.a. thick skin). Don't apologize for taking up space, don't let someone else's bad mood send you packing and running for the hills, and don't quit when the proverbial going gets tough. Plant your feet and own what you know - along with what you *don't* know. Don't be afraid to admit not knowing something - because let's face it: no one truly masters any single domain of cybersecurity. No matter the level of expertise or how long someone has been around, we are all still students who still have much to learn about the arts.
+> Let it all roll right off your back. You don't have to be the loudest person in the room to be formidable, but you do need armor - a thick skin. Don't apologize for taking up space. Don't let someone else's bad mood send you packing and running for the hills. And don't quit when the proverbial going gets tough. At the same time, protect your seat at the technical table: don't let yourself get quietly nudged into being the team's default note-taker or administrative assistant while everyone else grabs the hands-on tickets. Volunteer yourself for the hard technical problems and keep your hands on the keyboard.
 >
-> Question everything, and keep moving forward. When it gets uncomfortable, keep showing up. You're a lot tougher than you think - and in the end, you will realize that surviving a sometimes scary environment is completely worth it. Believe me, I know.
+> Plant your feet and own what you know, along with what you don't know. Never be afraid to admit that you either do not understand, or you do not have the answer. Besides, no one truly masters every corner of cybersecurity; regardless of title or tenure, we are all still students of the craft. Build a home lab, break virtual machines, read raw logs and try to make sense and learn how to decipher what it all means. Log files have purpose. Read them. Understand what they're trying to tell you, and learn how systems and operations actually function under the hood. Certifications open doors, sure, but practical muscle memory and a true understanding of how Ops keeps the lights on are what will earn you the real respect in the end.
 >
+> Question everything. No. Seriously - ***question everything.*** There are no stupid questions in this industry; the only stupid questions are the ones not asked. Don't stay silent when you don't understand a concept - that is a serious experience killer. Take copious amounts of notes, and start two logs from day one: a "CYA" (Cover Your ASSets) journal for accountability when major fires break out on your network (I promise it will save you when major fires break out on your network), and a "win folder" tracking every issue you caught, process you improved, and piece of positive feedback you earn. Quiet hard work rarely speaks for itself during a review season without receipts to back it up.
+>
+> Surround yourself with like-minded peers - real practitioners - sharp sysadmins, generous mentors, and communities of women who actually do the work - and tune out the loud social media clout chasers. Commit to being a lifelong learner who only moves forward, never backward. Keep your word - reliability and trustworthiness will carry your further than almost anything else. When things get uncomfortable, keep showing up, driven to be sharper and more curious than you were the day before. As a matter of fact, if cybersecurity is something you are truly passionate about, this won't be hard to do accomplish.
+>
+> You are far tougher than you may give yourself credit for. If you doubt your resilience right now, it is only because you have not been dropped into the environments that forge it yet. Surviving the steep, intimidating parts of this industry is completely worth it. It transforms you from a small minnow trailing behind the pack into one of the heavyweights leading the school.
+>
+> Believe me, I know.
+> 
 > All my best, and remember to always stay safe, stay vigilant, and stay informed.
 </details>
 
@@ -226,69 +234,490 @@ Quick tidbits of useful information.
 - [**Women CyberSecurity Society (WCS2)**](https://womencybersecuritysociety.org) - Canadian organization working to advance and retain women in cybersecurity while strengthening national cyber resilience.
 - [**Women in Security – Kansas City (WiS-KC)**](https://wiskc.org) - Regional group offering peer mentoring, workshops, networking, and scholarships for women and young girls in the Kansas City area.
 
-## · Youth & K–12 STEM Programs ·
-- [**Cyberjutsu Girls Academy (CGA)**](https://www.womenscyberjutsu.org/) - Monthly hands-on STEM and cybersecurity workshops for middle and high school girls hosted by WSC chapters.
-- [**CyberPatriot**](https://uscyberpatriot.org) - Air & Space Forces Association's National Youth Cyber Education Program featuring all-girl middle and high school competitive teams across all 50 U.S. states.
-- [**CybHER**](https://cybher.org) - Headquartered at Dakota State University; runs middle school through collegiate resources and the NSA-supported GenCyber Girls in CybHER Security residential camp.
-- [**Girl Scouts Cybersecurity Badge Program**](https://girlscouts.org) - 18 structured cybersecurity badges across K–12 levels covering cryptography, network defense, and digital footprints (originally launched with HPE).
-- [**Girl Security**](https://girlsecurity.org) - National training, mentorship, and workforce pipeline preparing high school girls and young women for careers in national security and cyber.
-- [**Girls4Tech (Mastercard)**](https://girls4tech.com) - STEM and cybersecurity curriculum teaching young girls encryption, biometrics, fraud detection, and digital investigation.
-- [**Girls Who Code**](https://girlswhocode.com) - Nationwide K–12 clubs and summer immersion programs closing the gender gap in computing and security.
-- [**NCWIT Aspirations in Computing**](https://aspirations.org) - National and state-level awards and community networks recognizing high school girls in computing and cybersecurity.
+---
 
-## · Training, Scholarships & Accelerators ·
-- [**100 Women in 100 Days (Inteligenca)**](https://lpages.co) - Workforce development accelerator combining fast-track technical training with mentorship for women pivoting into cybersecurity.
-- [**Code Like a Girl**](https://codelikeagirl.com) - Social enterprise equipping girls and women with technical coding skills and career support.
-- [**SANS Cyber Academies**](https://www.sans.org/cyber-academy) - Tuition-free, merit-based accelerated training and GIAC certification pathways (including WSC Women's Immersion Academy partnerships).
-- [**Women in Cyber Security (WiCS) – BAE Systems**] - School and university outreach program introducing students to real-world cybersecurity careers.
+<table>
+  <tr>
+    <td width="950" valign="top">
+      <h2>📌 Youth & K–12 STEM Programs</h2>
+<ul>
+  <li><a href="https://www.womenscyberjutsu.org/">Cyberjutsu Girls Academy (CGA)</a> - Monthly hands-on STEM and cybersecurity workshops for middle and high school girls hosted by WSC chapters.</li>
+  <li><a href="https://uscyberpatriot.org">CyberPatriot</a> - Air & Space Forces Association's National Youth Cyber Education Program featuring all-girl middle and high school competitive teams across all 50 U.S. states.</li>
+  <li><a href="https://cybher.org">CybHER</a> - Headquartered at Dakota State University; runs middle school through collegiate resources and the NSA-supported GenCyber Girls in CybHER Security residential camp.</li>
+  <li><a href="https://girlscouts.org">Girl Scouts Cybersecurity Badge Program</a> - 18 structured cybersecurity badges across K–12 levels covering cryptography, network defense, and digital footprints (originally launched with HPE).</li>
+  <li><a href="https://girlsecurity.org">Girl Security</a> - National training, mentorship, and workforce pipeline preparing high school girls and young women for careers in national security and cyber.</li>
+  <li><a href="https://girls4tech.com">Girls4Tech (Presented by Mastercard)</a> - STEM and cybersecurity curriculum teaching young girls encryption, biometrics, fraud detection, and digital investigation.</li>
+  <li><a href="https://girlswhocode.com">Girls Who Code</a> - Nationwide K–12 clubs and summer immersion programs closing the gender gap in computing and security.</li>
+  <li><a href="https://aspirations.org">NCWIT Aspirations in Computing</a> - National and state-level awards and community networks recognizing high school girls in computing and cybersecurity.</li>
+</ul>
+</td>
+  </tr>
+</table>
 
-## · Conferences & Events ·
-- **Day of Shecurity** - Free one-day technical and career conference for women entering or advancing in cybersecurity (hosted in San Francisco, Boston, and virtually).
-- **SquadCon (BlackGirlsHack)** - Annual technical conference and youth Girls Hack Village hosted alongside Las Vegas summer hacker conferences.
-- **The Diana Initiative** - Annual Las Vegas information security conference dedicated to women and underrepresented groups, featuring multiple speaker tracks, villages, and student scholarships.
-- **WiCyS Annual Conference** - Flagship annual gathering of women in cybersecurity featuring technical workshops, career fairs, and student scholarships.
-## · U.S. State-by-State Chapters & Student Clubs ·
-
-***Note:** Most national organizations (WiCyS, WSC, WISP, ISSA WIS, BlackGirlsHack, CyberPatriot, and Girl Scouts) maintain distributed chapters across all 50 states. Below are major regional hubs and active university student chapters.*
+---
 
 
 <table>
   <tr>
-    <td width="350" valign="top">
-      <h3>Alabama</h3>
-      <ul><li><a href="wicys.io"></a>wicys</li></ul>
-      <p>GitHub automatically renders a subtle border and padding around table cells, giving you a reliable card layout without inline CSS.</p>
-      <a href="https://example.com"><b>Learn More →</b></a>
-    </td>
+    <td width="950" valign="top">
+      <h2>📌 Training, Scholarships & Accelerators</h2>
+<ul>
+  <li><a href="https://lpages.co">100 Women in 100 Days (Inteligenca)</a> - Workforce development accelerator combining fast-track technical training with mentorship for women pivoting into cybersecurity.</li>
+  <li><a href="https://codelikeagirl.com">Code Like a Girl</a> - Social enterprise equipping girls and women with technical coding skills and career support.</li>
+  <li><a href="https://www.sans.org/cyber-academy">SANS Cyber Academies</a> - Tuition-free, merit-based accelerated training and GIAC certification pathways (including WSC Women's Immersion Academy partnerships).</li>
+  <li><a href="#">Women in Cyber Security (WiCS) – BAE Systems</a> - School and university outreach program introducing students to real-world cybersecurity careers.</li>
+  </ul>
+</td>
   </tr>
 </table>
 
+---
 
-- **Alabama** - [WiCyS Central Alabama](https://www.wicys.org/wicys-central-alabama-affiliate/), [WiCyS Northern Alabama (Huntsville)](https://www.wicys.org/wicys-northern-alabama-affiliate/), [University of Alabama in Huntsville (UAH) WiCyS](https://www.wicys.org/project/the-university-of-alabama-in-huntsville/).
-- **Arizona** - [WiCyS Phoenix](https://www.wicys.org/wicys-phoenix-az/), [Cybersecurity Council of Arizona](https://www.linkedin.com/company/ccofaz), [University of Arizona WiCyS](https://wicysuarizona.com/), [Arizona State University (ASU) WiCyS](https://infosci.arizona.edu/wicys).
-- **California** - [WiCyS Los Angeles](https://www.wicys.org/wicys-los-angeles/), [WiCyS Silicon Valley](https://www.wicys.org/wicys-silicon-valley/), [WiCyS San Diego](https://wicyssandiego.org/), WSC SoCal, WSC Bay Area, [WISP Bay Area & LA](https://www.instagram.com/wispsfbayarea/), [CSUSB WiCyS](https://www.csusb.edu/cybersecurity/student-resources/student-clubs/women-cybersecurity-wicys), [UC Irvine WiCyS](https://sites.uci.edu/wicys/), [UC Berkeley Women in Tech/Security](https://www.ischool.berkeley.edu/events/2025/women-tech-panel), [Cal Poly Pomona SWIFT](https://www.calpolyswift.org/).
-- **Colorado** - [WiCyS Colorado](https://www.wicysco.org/), [ISSA Denver Women in Security](https://www.denverissa.org/), [University of Colorado Colorado Springs (UCCS) WiCyS](https://mlc.uccs.edu/organization/wicys), [Regis University WiCyS](https://www.regis.edu/academics/colleges-and-schools/anderson/cofr-cias), [National Cybersecurity Center (NCC) Girls Camps](https://www.ncsc.gov.uk/cyber-skills).
-- **Florida** - [WSC Jacksonville](https://womenscyberjutsu.org/members/group.aspx?id=213164), [WiCyS Tampa Bay](https://bullsconnect.usf.edu/wicys/), [WiCyS South Florida](https://www.wicys.org/wicys-florida-affiliate/), [Florida International University (FIU) WiCyS](https://wicys.cs.fiu.edu/), [UCF Women in Cyber](https://hackucf.org/wicys), [Florida State University (FSU) WiCyS](https://www.cs.fsu.edu/academics/women-in-computer-science/).
-- **Georgia** - [WSC Atlanta](https://x.com/wsc_atlanta), [WiCyS Georgia](https://www.wicys.org/wicys-georgia-affiliate/), [BlackGirlsHack Atlanta](https://www.blackgirlshack.org/), [Georgia Tech WiCyS](https://gatech.campuslabs.com/engage/organization/wicys), [Kennesaw State University WiCyS](https://www.wicys.org/project/kennesaw-state-university/).
-- **Illinois** - [WSC Chicago](https://www.wicys.org/wicys-chicago-affiliate/), [WiCyS Chicago](https://www.instagram.com/wicys.depaul/), [DePaul University WiCyS](https://www.wicys.org/project/depaul-university/), [UIUC Women in Computer Science/Security](https://wcs.illinois.edu/).
-- **Indiana** - [Indiana University Bloomington WiCyS](https://beinvolved.indiana.edu/organization/wicys), [Purdue University Women in Cyber](https://www.wicys.org/project/indiana-university-bloomington/).
-- **Maryland & Washington, D.C. (DMV)** - [WSC DMV-DC Metro](https://womenscyberjutsu.org/events/event_list.asp?show=&group=180538&DGPCrSrt=&DGPCrPg=2), [WSC Baltimore](https://womenscyberjutsu.org/members/group.aspx?id=162010), [WiCyS Mid-Atlantic](https://www.wicys.org/wicys-mid-atlantic-affiliate/), [WISP DC](https://www.wisporg.com/upcoming-events/wisp-world-birthday-tour-washington-dc), [Prince George's Community College WiCyS](https://www.wicys.org/project/prince-georges-community-college/), [University of Maryland (UMBC / College Park) WiCyS](https://www.wicys.org/project/university-of-maryland-college-park/).
-- **Massachusetts** - [WiCyS New England](https://www.wicys.org/wicys-massachusetts-affiliate/), [Northeastern University WiCyS](https://www.instagram.com/nuwicys/), [Boston University WiCyS](https://www.bu.edu/spark/students/ignite/), [MIT Women in EECS](https://womenineecs.mit.edu/index.html).
-- **Michigan** - [Central Michigan University WiCyS](https://www.wicys.org/wicys-michigan-affiliate/), [University of Michigan Women in Computing/Security](https://girlsencoded.eecs.umich.edu/).
-- **Minnesota** - [WiCyS Minnesota (Twin Cities)](https://mnwicys.org/), [University of Minnesota WiCyS](https://www.instagram.com/umnwicys/), [Metropolitan State University WiCyS](https://www.wicys.org/project/metropolitan-state-university-of-denver/).
-- **Missouri / Kansas** - [Women in Security – Kansas City (WiS-KC)](https://www.wiskc.org/).
-- **Nebraska** - [WSC & WiCyS Omaha,Nebraska](https://www.meetup.com/omaha-women-in-cyber/).
-- **Nevada** - [WSC Las Vegas](https://womenscyberjutsu.org/members/group.aspx?id=212982), [WiCyS Las Vegas](https://involvementcenter.unlv.edu/organization/wicys) (home to [The Diana Initiative](https://www.dianainitiative.org/) & [SquadCon](https://squadcon.me/)).
-- **New Jersey** - [Rider University WiCyS](https://www.rider.edu/admissions/partnerships/benefits/women-in-cybersecurity), [New Jersey Institute of Technology (NJIT) WiCyS](https://wicsnjit.com/).
-* **WSC New York** – [WSC NYC Chapter](https://womenscyberjutsu.org), [WiCyS NY Metro Official Directory Page](https://wicys.org), [Pace University WiCyS](https://pace.edu), [NYU Women in Cybersecurity](https://nyu.edu), [WiCyS NYU Student Chapter](https://linkedin.com), [Fordham University WiCyS](https://wicys.org)
-- **North Carolina** - [WSC East Carolina (Fayetteville/Raleigh/Jacksonville)](https://womenscyberjutsu.org/members/group.aspx?id=157071), [WiCyS North Carolina](https://ncwicys.org)
-- **Ohio** - [WiCyS Ohio](https://www.wicys.org/wicys-northeast-ohio-affiliate/), [The Ohio State University (OSU) WiCyS](https://org.osu.edu/womenincyber/), [University of Cincinnati WiCyS](https://www.wicys.org/project/university-of-cincinnati/)
-- **Pennsylvania** - [WiCyS Delaware Valley (Philadelphia)](https://www.wicys.org/wicys-delaware-valley-affiliate/), [Pittsburgh WiCyS](https://www.wicys.org/wicys-pittsburgh-affiliate/), [Arcadia University WiCyS](https://wicys.org), [Carnegie Mellon Women@SCS](https://cmu.edu), [WiCyS at Penn State University Park](https://psu.edu), [Penn State Discover Page](https://psu.edu)
-- **South Dakota** - [CybHER (Dakota State University, Madison)](https://cybher.org), [DSU CybHER Security Institute](https://dsu.edu)
-- **Tennessee** - [WiCyS Global Headquarters (Cookeville)](https://wicys.org), [WiCyS Middle Tennessee](https://wicystennessee.org), [Tennessee Tech University WiCyS–TTU CEROC Security Workforce Development](https://tntech.edu), [TTU Cyber Student Orgs](https://tntech.edu)
-- **Texas** - [WSC Dallas Chapter](https://womenscyberjutsu.org), [WSC Alamo (San Antonio)–Women's Society of Cyberjutsu Groups](https://womenscyberjutsu.org), [WSC Houston–Women's Society of Cyberjutsu Groups](https://womenscyberjutsu.org), [WiCyS Austin Affiliate Site](https://www.wicys.org/wicys-austin-affiliate/), [WiCyS Official Directory Page](https://wicys.org), [WiCyS DFW](https://www.wicys.org/wicys-dallas-fort-worth-affiliate/), [WiCyS Official Directory Page](https://wicys.org), [WiCyS Houston](https://www.wicys.org/wicys-houston-affiliate/), [UTSA WiCyS–RowdyLink Organization Page](https://campuslabs.com), [Texas A&M WiCyS–TAMU Get Involved Organization Page](https://getinvolved.tamu.edu/org/wicys), [UT Dallas WiCyS](https://jonssonstuco.utdallas.edu/organization-directory/women-in-cybersecurity/)
-- **Virginia** - [SC Northern Virginia–Women's Society of Cyberjutsu (HQ / NoVA)](https://womenscyberjutsu.org), [WiCyS Virginia](https://wicys.org), [ISSA Northern Virginia WIS (ISSA-NOVA) Women in Security](http://issa-nova.org), [Virginia Tech WiCyS](https://wicys.org), [George Mason University WiCyS (GMU Mason360 Organization Page)](https://gmu.edu), [James Madison University WiCyS](https://wicys.org)
-- **Washington** - [WiCyS Pacific Northwest (Seattle/Bellevue)](https://www.wicys.org/wicys-western-washington/), [WISP Seattle](https://www.wisporg.com/local-group-seattle), [University of Washington WiCyS](https://www.instagram.com/wicys.uw/), [Western Washington University WiCyS](https://cs.wwu.edu/department-clubs).
+<table>
+  <tr>
+    <td width="950" valign="top">
+      <h2>📌 Conferences & Events</h2>
+<ul>
+  <li><a href="#">Day of Shecurity</a> - Free one-day technical and career conference for women entering or advancing in cybersecurity (hosted in San Francisco, Boston, and virtually).</li>
+  <li><a href="#">SquadCon (BlackGirlsHack)</a> - Annual technical conference and youth Girls Hack Village hosted alongside Las Vegas summer hacker conferences.</li>
+  <li><a href="#">The Diana Initiative</a> - Annual Las Vegas information security conference dedicated to women and underrepresented groups, featuring multiple speaker tracks, villages, and student scholarships.</li>
+  <li><a href="#">WiCyS Annual Conference</a> - Flagship annual gathering of women in cybersecurity featuring technical workshops, career fairs, and student scholarships.</li>
+  </ul>
+</td>
+  </tr>
+</table>
+
+---
+
+
+<table>
+  <tr>
+    <td width="950" valign="top">
+      <h2>📌 U.S State-by-State Chapters & Clubs</h2>
+      <p><em><b>Note:</b> Most national organizations (WiCyS, WSC, WISP, ISSA WIS, BlackGirlsHack, CyberPatriot, and Girl Scouts) maintain distributed chapters across all 50 states. Below are major regional hubs and active university student chapters.</em></p>
+
+---
+
+<h3>Alabama</h3>
+<ul>
+<li><a href="https://www.wicys.org/wicys-central-alabama-affiliate/"></a>WiCyS Central Alabama</li>
+<li><a href="https://www.wicys.org/wicys-northern-alabama-affiliate/"></a>WiCyS Northern Alabama (Huntsville)</li>
+<li><a href="https://www.wicys.org/project/the-university-of-alabama-in-huntsville/"></a>University of Alabama in Huntsville (UAH) WiCyS</li>
+      </ul>      <a href="https://example.com"><b>Learn More →</b><
+  </ul>
+</td>
+  </tr>
+</table>
+
+---
+
+<table>
+  <tr>
+    <td width="950" valign="top">
+<h3>Arizona</h3>
+      <ul>
+<li><a href="https://www.wicys.org/wicys-phoenix-az/"></a>WiCyS Phoenix</li>
+<li><a href="https://www.linkedin.com/company/ccofaz"></a>Cybersecurity Council of Arizona</li>
+<li><a href="https://wicysuarizona.com/"></a>University of Arizona WiCyS</li>
+<li><a href="https://infosci.arizona.edu/wicys"></a>Arizona State University (ASU) WiCyS</li>
+  </ul>
+</td>
+  </tr>
+</table>
+
+---
+
+<table>
+  <tr>
+    <td width="950" valign="top">
+<h3>California</h3>
+      <ul>
+<li><a href="https://www.wicys.org/wicys-los-angeles/"></a>WiCyS Los Angeles</li>
+<li><a href="https://www.wicys.org/wicys-silicon-valley/"></a>WiCyS Silicon Valley</li>
+<li><a href="https://wicyssandiego.org/"></a>WiCyS San Diego</li>
+<li><a href="https://www.instagram.com/wispsfbayarea/"></a>WISP Bay Area & LA</li>
+<li><a href="https://www.csusb.edu/cybersecurity/student-resources/student-clubs/women-cybersecurity-wicys"></a>California State University San Bernardino (CSUSB) WiCyS</li>
+<li><a href="https://sites.uci.edu/wicys/"></a>UC Irvine WiCyS</li>
+<li><a href="https://www.ischool.berkeley.edu/events/2025/women-tech-panel"></a>UC Berkeley Women in Tech/Security</li>
+<li><a href="https://www.calpolyswift.org/"></a>Cal Poly Pomona SWIFT</li>
+      </ul>
+</td>
+  </tr>
+</table>
+
+---
+
+<table>
+  <tr>
+    <td width="950" valign="top">
+<h3>Colorado</h3>
+      <ul>
+<li><a href="https://www.wicys.org/wicys-los-angeles/"></a>WiCyS Los Angeles</li>
+<li><a href="https://www.wicys.org/wicys-silicon-valley/"></a>WiCyS Silicon Valley</li>
+<li><a href="https://wicyssandiego.org/"></a>WiCyS San Diego</li>
+<li><a href="https://www.instagram.com/wispsfbayarea/"></a>WISP Bay Area & LA</li>
+<li><a href="https://www.csusb.edu/cybersecurity/student-resources/student-clubs/women-cybersecurity-wicys"></a>California State University San Bernardino (CSUSB) WiCyS</li>
+<li><a href="https://sites.uci.edu/wicys/"></a>UC Irvine WiCyS</li>
+<li><a href="https://www.ischool.berkeley.edu/events/2025/women-tech-panel"></a>UC Berkeley Women in Tech/Security</li>
+<li><a href="https://www.calpolyswift.org/"></a>Cal Poly Pomona SWIFT</li>
+     </ul>
+</td>
+  </tr>
+</table>
+
+---
+
+<table>
+  <tr>
+    <td width="950" valign="top">
+<h3>Colorado</h3>
+      <ul>
+<li><a href="https://www.wicysco.org/"></a>WiCyS Colorado</li>
+<li><a href="https://www.denverissa.org/"></a>ISSA Denver Women in Security</li>
+<li><a href="https://mlc.uccs.edu/organization/wicys"></a>University of Colorado-Colorado Springs (UCCS) WiCyS</li>
+<li><a href="https://www.regis.edu/academics/colleges-and-schools/anderson/cofr-cias"></a>Regis University WiCyS</li>
+<li><a href="https://www.ncsc.gov.uk/cyber-skills"></a>National Cybersecurity Center (NCC) Girls Camps</li>
+     </ul>
+</td>
+  </tr>
+</table>
+
+---
+
+<table>
+  <tr>
+    <td width="950" valign="top">
+<h3>Florida</h3>
+      <ul>
+<li><a href="https://womenscyberjutsu.org/members/group.aspx?id=213164"></a>WSC Jacksonville</li>
+<li><a href="https://bullsconnect.usf.edu/wicys/"></a>WiCyS Tampa Bay</li>
+<li><a href="https://www.wicys.org/wicys-florida-affiliate/"></a>WiCyS South Florida</li>
+<li><a href="https://wicys.cs.fiu.edu/"></a>Florida International University (FIU) WiCyS</li>
+<li><a href="https://hackucf.org/wicys"></a>UCF Women in Cyber</li>
+<li><a href="https://www.cs.fsu.edu/academics/women-in-computer-science/"></a>Florida State University (FSU) WiCyS</li>      
+      </ul>
+</td>
+  </tr>
+</table>
+
+---
+
+<table>
+  <tr>
+    <td width="950" valign="top">
+<h3>Georgia</h3>
+      <ul>
+<li><a href="https://x.com/wsc_atlanta"></a>WSC Atlanta</li>
+<li><a href="https://www.wicys.org/wicys-georgia-affiliate/"></a>WiCyS Georgia</li>
+<li><a href="https://www.blackgirlshack.org/"></a>BlackGirlsHack Atlanta</li>
+<li><a href="https://gatech.campuslabs.com/engage/organization/wicys"></a>Georgia Tech WiCyS</li>
+<li><a href="https://www.wicys.org/project/kennesaw-state-university/"></a>Kennesaw State University WiCyS</li>
+      </ul>
+</td>
+  </tr>
+</table>
+
+---
+
+<table>
+  <tr>
+    <td width="950" valign="top">
+<h3>Illinois</h3>
+      <ul>
+<li><a href="https://www.wicys.org/wicys-chicago-affiliate/"></a>WSC Chicago</li>
+<li><a href="https://www.instagram.com/wicys.depaul/"></a>WiCyS Chicago</li>
+<li><a href="https://www.wicys.org/project/depaul-university/"></a>DePaul University WiCyS</li>
+<li><a href="https://wcs.illinois.edu/"></a>UIUC Women in Computer Science/Security</li>
+      </ul>
+</td>
+  </tr>
+</table>
+
+---
+
+<table>
+  <tr>
+    <td width="950" valign="top">
+<h3>Indiana</h3>
+      <ul>
+<li><a href="https://beinvolved.indiana.edu/organization/wicys"></a>Indiana University Bloomington WiCyS</li>
+<li><a href="https://www.wicys.org/project/indiana-university-bloomington/"></a>Purdue University Women in Cyber</li>
+      </ul>
+</td>
+  </tr>
+</table>
+
+---
+
+<table>
+  <tr>
+    <td width="950" valign="top">
+<h3>Maryland & Washington, D.C. (DMV)</h3>
+      <ul>
+<li><a href="https://womenscyberjutsu.org/events/event_list.asp?show=&group=180538&DGPCrSrt=&DGPCrPg=2"></a>WSC DMV-DC Metro</li>
+<li><a href="https://womenscyberjutsu.org/members/group.aspx?id=162010"></a>WSC Baltimore</li>
+<li><a href="https://www.wicys.org/wicys-mid-atlantic-affiliate/"></a>WiCyS Mid-Atlantic</li>
+<li><a href="https://www.wisporg.com/upcoming-events/wisp-world-birthday-tour-washington-dc"></a>WISP DC</li>
+<li><a href="https://www.wicys.org/project/prince-georges-community-college/"></a>Prince George's Community College WiCyS</li>
+<li><a href="https://www.wicys.org/project/university-of-maryland-college-park/"></a>University of Maryland (UMBC / College Park) WiCyS</li>
+</ul>
+</td>
+  </tr>
+</table>
+
+---
+
+<table>
+  <tr>
+    <td width="950" valign="top">
+<h3>Massachusetts</h3>
+      <ul>
+<li><a href="https://www.wicys.org/wicys-massachusetts-affiliate/"></a>WiCyS New England</li>
+<li><a href="https://www.instagram.com/nuwicys/"></a>Northeastern University WiCyS</li>
+<li><a href="https://www.bu.edu/spark/students/ignite/"></a>Boston University WiCyS</li>
+<li><a href="https://womenineecs.mit.edu/index.html"></a>MIT Women in EECS</li>
+</ul>
+</td>
+  </tr>
+</table>
+
+---
+
+<table>
+  <tr>
+    <td width="950" valign="top">
+<h3>Michigan</h3>
+      <ul>
+<li><a href="https://www.wicys.org/wicys-michigan-affiliate/"></a>Central Michigan University WiCyS</li>
+<li><a href="https://girlsencoded.eecs.umich.edu/"></a>University of Michigan Women in Computing/Security</li>
+</ul>
+</td>
+  </tr>
+</table>
+
+---
+
+<table>
+  <tr>
+    <td width="950" valign="top">
+<h3>Minnesota</h3>
+      <ul>
+<li><a href="https://mnwicys.org/"></a>WiCyS Minnesota (Twin Cities)</li>
+<li><a href="https://www.instagram.com/umnwicys/"></a>University of Minnesota WiCyS</li>
+<li><a href="https://www.wicys.org/project/metropolitan-state-university-of-denver/"></a>Metropolitan State University WiCyS</li>
+      </ul>
+</td>
+  </tr>
+</table>
+
+---
+
+<table>
+  <tr>
+    <td width="950" valign="top">
+<h3>Missouri / Kansas</h3>
+      <ul>
+<li><a href="https://www.wiskc.org/"></a>Women in Security – Kansas City (WiS-KC)</li>
+      </ul>
+</td>
+  </tr>
+</table>
+
+---
+
+<table>
+  <tr>
+    <td width="950" valign="top">
+<h3>Nebraska</h3>
+      <ul>
+<li><a href="https://www.meetup.com/omaha-women-in-cyber/"></a>WSC & WiCyS Omaha, Nebraska</li>
+      </ul>
+</td>
+  </tr>
+</table>
+
+---
+
+<table>
+  <tr>
+    <td width="950" valign="top">
+<h3>Nevada</h3>
+      <ul>
+<li><a href="https://womenscyberjutsu.org/members/group.aspx?id=212982"></a>WSC Las Vegas</li>
+<li><a href="https://womenscyberjutsu.org/members/group.aspx?id=212982"></a>WiCyS Las Vegas</li>
+<li><a href="https://womenscyberjutsu.org/members/group.aspx?id=212982"></a>WSC Las Vegas</li>
+<li><a href="https://involvementcenter.unlv.edu/organization/wicys"></a>WSC Las Vegas</li>
+<li><a href="https://www.dianainitiative.org/"></a>The Diana Initiative</li>
+<li><a href="https://squadcon.me/"></a>SquadCon</li>
+</ul>
+</td>
+  </tr>
+</table>
+
+---
+
+<table>
+  <tr>
+    <td width="950" valign="top">
+<h3>New Jersey</h3>
+      <ul>
+<li><a href="https://www.rider.edu/admissions/partnerships/benefits/women-in-cybersecurity"></a>Rider University WiCyS</li>
+<li><a href="https://wicsnjit.com/"></a>New Jersey Institute of Technology (NJIT) WiCyS</li>
+</ul>
+</td>
+  </tr>
+</table>
+
+---
+
+<table>
+  <tr>
+    <td width="950" valign="top">
+<h3>New York</h3>
+      <ul>
+<li><a href="https://womenscyberjutsu.org"></a>WSC NYC Chapter</li>
+<li><a href="https://wicys.org"></a>WiCyS NY Metro Official Directory Page</li>
+<li><a href="https://pace.edu"></a>Pace University WiCyS</li>
+<li><a href="https://nyu.edu"></a>NYU Women in Cybersecurity</li>
+<li><a href="https://linkedin.com"></a>WiCyS NYU Student Chapter</li>
+<li><a href="https://wicys.org"></a>Fordham University WiCyS</li>
+      </ul>
+</td>
+  </tr>
+</table>
+
+---
+
+<table>
+  <tr>
+    <td width="950" valign="top">
+<h3>North Carolina</h3>
+      <ul>
+<li><a href="https://womenscyberjutsu.org/members/group.aspx?id=157071"></a>WSC East Carolina (Fayetteville/Raleigh/Jacksonville)</li>
+<li><a href="https://ncwicys.org"></a>WiCyS North Carolina</li>
+      </ul>
+</td>
+  </tr>
+</table>
+
+---
+
+<table>
+  <tr>
+    <td width="950" valign="top">
+<h3>Ohio</h3>
+      <ul>
+<li><a href="https://www.wicys.org/wicys-northeast-ohio-affiliate/"></a>WiCyS Ohio</li>
+<li><a href="https://org.osu.edu/womenincyber/"></a>Ohio State University (OSU) WiCyS</li>
+<li><a href="https://www.wicys.org/project/university-of-cincinnati/"></a>University of Cincinnati WiCyS</li>
+      </ul>
+</td>
+  </tr>
+</table>
+
+---
+
+<table>
+  <tr>
+    <td width="950" valign="top">
+<h3>Pennsylvania</h3>
+      <ul>
+<li><a href="https://www.wicys.org/wicys-delaware-valley-affiliate/"></a>WiCyS Delaware Valley (Philadelphia)</li>
+<li><a href="https://www.wicys.org/wicys-pittsburgh-affiliate/"></a>Pittsburgh WiCyS</li>
+<li><a href="https://wicys.org"></a>Arcadia University WiCyS</li>
+<li><a href="https://cmu.edu"></a>Carnegie Mellon Women@SCS</li>
+<li><a href="https://psu.edu"></a>WiCyS at Penn State University Park</li>
+      </ul>
+</td>
+  </tr>
+</table>
+
+---
+
+<table>
+  <tr>
+    <td width="950" valign="top">
+<h3>South Dakota</h3>
+      <ul>
+<li><a href="https://cybher.org"></a>CybHER (Dakota State University, Madison)</li>
+<li><a href="https://dsu.edu"></a>DSU CybHER Security Institute</li>
+      </ul>
+</td>
+  </tr>
+</table>
+
+---
+
+<table>
+  <tr>
+    <td width="950" valign="top">
+<h3>Tennessee</h3>
+      <ul>
+<li><a href="https://wicys.org"></a>WiCyS Global Headquarters (Cookeville)</li>
+<li><a href="https://wicystennessee.org"></a>WiCyS Middle Tennessee</li>
+<li><a href="https://tntech.edu"></a>Tennessee Tech University WiCyS–TTU CEROC Security Workforce Development</li>
+<li><a href="https://tntech.edu"></a>TTU Cyber Student Orgs</li>
+      </ul>
+</td>
+  </tr>
+</table>
+
+---
+
+<table>
+  <tr>
+    <td width="950" valign="top">
+<h3>Texas</h3>
+      <ul>
+<li><a href="https://womenscyberjutsu.org"></a>WSC Dallas Chapter</li>
+<li><a href="https://womenscyberjutsu.org"></a>WSC Alamo (San Antonio)–Women's Society of Cyberjutsu Groups</li>
+<li><a href="https://womenscyberjutsu.org"></a>WSC Houston–Women's Society of Cyberjutsu Groups</li>
+<li><a href="https://www.wicys.org/wicys-austin-affiliate/"></a>WiCyS Austin Affiliate Site</li>
+<li><a href="https://wicys.org"></a>WiCyS Official Directory Page</li>
+<li><a href="https://www.wicys.org/wicys-dallas-fort-worth-affiliate/"></a>WiCyS DFW</li>
+<li><a href="https://www.wicys.org/wicys-austin-affiliate/"></a>WiCyS Austin Affiliate Site</li>
+<li><a href="https://www.wicys.org/wicys-houston-affiliate/"></a>WiCyS Houston</li>
+<li><a href="https://campuslabs.com"></a>UTSA WiCyS–RowdyLink Organization Page</li>
+<li><a href="https://getinvolved.tamu.edu/org/wicys"></a>Texas A&M WiCyS–TAMU Get Involved Organization Page</li>
+<li><a href="https://jonssonstuco.utdallas.edu/organization-directory/women-in-cybersecurity/"></a>UT Dallas WiCyS</li>
+      </ul>
+</td>
+  </tr>
+</table>
+
+---
+
+<table>
+  <tr>
+    <td width="950" valign="top">
+<h3>Virginia</h3>
+      <ul>
+<li><a href="https://womenscyberjutsu.org"></a>SC Northern Virginia–Women's Society of Cyberjutsu (HQ / NoVA)</li>
+<li><a href="https://wicys.org"></a>WiCyS Virginia</li>
+<li><a href="http://issa-nova.org"></a>ISSA Northern Virginia WIS (ISSA-NOVA) Women in Security</li>
+<li><a href="https://www.wicys.org/"></a>Virginia Tech WiCyS</li>
+<li><a href="https://gmu.edu"></a>George Mason University WiCyS (GMU Mason360 Organization Page)</li>
+<li><a href="https://wicys.org"></a>James Madison University WiCyS</li>
+      </ul>
+</td>
+  </tr>
+</table>
+
+---
+
+<table>
+  <tr>
+    <td width="950" valign="top">
+<h3>Washington</h3>
+      <ul>
+<li><a href="https://www.wicys.org/wicys-western-washington/"></a>WiCyS Pacific Northwest (Seattle/Bellevue)</li>
+<li><a href="https://www.wisporg.com/local-group-seattle"></a>WISP Seattle</li>
+<li><a href="https://www.instagram.com/wicys.uw/"></a>University of Washington WiCyS</li>
+<li><a href="https://cs.wwu.edu/department-clubs"></a>Western Washington University WiCyS</li>
+      </ul>
+</td>
+  </tr>
+</table>
 
 ---
 
